@@ -1,0 +1,763 @@
+{
+  "id": "culture",
+  "title": "Arts and culture",
+  "icon": "🎭",
+  "stories": [
+    {
+      "id": "culture-song-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "A song from home",
+      "speaker": "Music teacher",
+      "focus": [
+        "听",
+        "老师",
+        "喜欢",
+        "中国",
+        "电视"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你喜欢听什么歌？", "en": "What songs do you like listening to?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我喜欢听中国歌。", "en": "I like listening to Chinese songs." },
+              "reply": { "text": "我会唱一首北京的歌。", "en": "I can sing a song from Beijing." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我喜欢妈妈在家唱的歌。", "en": "I like the song my mother sings at home." },
+              "reply": { "text": "我也想听听。", "en": "I'd like to hear it too." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你去过北京吗？", "en": "Have you been to Beijing?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "去过，我朋友住在北京。", "en": "Yes, my friend lives in Beijing." },
+              "reply": { "text": "那你听听歌里说的地方。", "en": "Then listen for the places in the song." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有，我在电视上看过北京。", "en": "No, I've seen Beijing on TV." },
+              "reply": { "text": "这首歌里有很多北京的故事。", "en": "This song tells lots of stories about Beijing." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "妈妈什么时候唱这首歌？", "en": "When does your mother sing that song?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "她做饭的时候唱。", "en": "When she's cooking." },
+              "reply": { "text": "我爸爸做饭的时候也唱歌。", "en": "My dad sings when he cooks too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我睡觉前，她给我唱。", "en": "She sings it to me before I go to sleep." },
+              "reply": { "text": "我也喜欢听妈妈唱歌。", "en": "I like listening to my mother sing too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "今天学一首新歌吧。你想怎么学？", "en": "Let's learn a new song today. How would you like to start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "老师，您先唱，我听。", "en": "You sing first, teacher. I'll listen." },
+              "reply": { "text": "好，你听第一句。", "en": "OK, listen to the first line." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我们一起唱吧。", "en": "Let's sing together." },
+              "reply": { "text": "好，我们慢慢唱。", "en": "OK, let's sing slowly." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "这句话你听懂了吗？", "en": "Do you understand this line?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "听懂了，这个人想家了。", "en": "Yes, the person misses home." },
+              "reply": { "text": "对，你听得很好。", "en": "That's right. You listened carefully." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "请再唱一次。", "en": "One more time, please." },
+              "reply": { "text": "好，这次我唱慢一点儿。", "en": "OK, I'll sing more slowly this time." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "明天想给谁唱？", "en": "Who would you like to sing for tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "给我妈妈唱。", "en": "For my mother." },
+              "reply": { "text": "她会很高兴的！", "en": "She'll be so happy!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "给我的同学唱。", "en": "For my classmates." },
+              "reply": { "text": "好，明天大家一起唱！", "en": "Great, tomorrow we'll all sing together!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-song-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "A song from home",
+      "speaker": "Music teacher",
+      "focus": [
+        "canción",
+        "música",
+        "casa",
+        "escuchar",
+        "cantar"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Qué música te gusta escuchar?", "en": "What music do you like listening to?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Me gustan las canciones de España.", "en": "I like songs from Spain." },
+              "reply": { "text": "Sé cantar una canción de Madrid.", "en": "I can sing a song from Madrid." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gusta la canción que canta mi madre en casa.", "en": "I like the song my mother sings at home." },
+              "reply": { "text": "Yo también quiero escucharla.", "en": "I'd like to hear it too." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Conoces Madrid?", "en": "Do you know Madrid?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, mi amiga vive en Madrid.", "en": "Yes, my friend lives in Madrid." },
+              "reply": { "text": "Entonces escucha qué lugares salen en la canción.", "en": "Then listen for the places in the song." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, solo he visto Madrid en la tele.", "en": "No, I've only seen Madrid on TV." },
+              "reply": { "text": "Esta canción cuenta muchas historias de Madrid.", "en": "This song tells many stories about Madrid." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Cuándo canta tu madre esa canción?", "en": "When does your mother sing that song?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Cuando prepara la comida.", "en": "When she's cooking." },
+              "reply": { "text": "Mi padre también canta cuando cocina.", "en": "My dad sings when he cooks too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me la canta antes de dormir.", "en": "She sings it to me before I go to sleep." },
+              "reply": { "text": "A mí también me gusta escuchar a mi madre cantar.", "en": "I like listening to my mother sing too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Hoy vamos a aprender una canción nueva. ¿Cómo empezamos?", "en": "Let's learn a new song today. How would you like to start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Profe, canta tú primero. Yo escucho.", "en": "You sing first, teacher. I'll listen." },
+              "reply": { "text": "Bien, escucha la primera frase.", "en": "OK, listen to the first line." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Podemos cantar juntos.", "en": "Let's sing together." },
+              "reply": { "text": "Sí, vamos a cantar despacio.", "en": "OK, let's sing slowly." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Entiendes esta frase?", "en": "Do you understand this line?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, la persona echa de menos su casa.", "en": "Yes, the person misses home." },
+              "reply": { "text": "Exacto. Has escuchado muy bien.", "en": "That's right. You listened carefully." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Otra vez, por favor.", "en": "One more time, please." },
+              "reply": { "text": "Vale, esta vez canto más despacio.", "en": "OK, I'll sing more slowly this time." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Para quién quieres cantar mañana?", "en": "Who would you like to sing for tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Para mi madre.", "en": "For my mother." },
+              "reply": { "text": "¡Se va a poner muy contenta!", "en": "She'll be so happy!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Para mi clase.", "en": "For my classmates." },
+              "reply": { "text": "¡Bien, mañana cantamos todos juntos!", "en": "Great, tomorrow we'll all sing together!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-card-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "A New Year’s card",
+      "speaker": "Workshop host",
+      "focus": [
+        "年",
+        "快乐",
+        "红",
+        "送",
+        "写"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "新年快到了，你想做一张什么样的卡片？", "en": "New Year's coming. What kind of card would you like to make?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想做一张红色的。", "en": "I'd like to make a red card." },
+              "reply": { "text": "好，红纸在你左边。", "en": "OK, the red paper's on your left." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想在上面画我们一家人。", "en": "I want to draw my family on it." },
+              "reply": { "text": "那你可以用这张大一点儿的纸。", "en": "Then you can use this larger piece of paper." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "在红纸上写什么颜色的字好看？", "en": "What color looks good for writing on red paper?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我觉得白色的字很好看。", "en": "I think white looks nice." },
+              "reply": { "text": "你先写一个字看看。", "en": "Try writing one character first." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "可以用黑色吗？", "en": "Can I use black?" },
+              "reply": { "text": "当然，黑色的笔在这儿。", "en": "Of course, here's the black marker." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你准备把谁画在中间？", "en": "Who will you draw in the middle?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我的爸爸妈妈。", "en": "My dad and my mom." },
+              "reply": { "text": "那你可以把自己画在他们旁边。", "en": "You can draw yourself next to them." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我的小妹妹，她今年三岁。", "en": "My little sister. She's three this year." },
+              "reply": { "text": "给她画个大大的笑脸吧！", "en": "Give her a great big smile!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "这张卡你想送给谁？", "en": "Who is this card for?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "送给爷爷奶奶。", "en": "My grandparents." },
+              "reply": { "text": "他们看到你写的字一定很高兴。", "en": "They'll be delighted to read what you write." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "送给一个在国外的朋友。", "en": "A friend who lives abroad." },
+              "reply": { "text": "那你得早点儿寄出去。", "en": "Then you'll need to mail it soon." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "你最想对他们说什么？", "en": "What would you most like to tell them?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "新年快乐，身体健康！", "en": "Happy New Year and good health!" },
+              "reply": { "text": "好，别忘了在下面写上名字。", "en": "Good, remember to sign at the bottom." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想说，我很快就回家看你们。", "en": "I want to tell them I'll be home to see them soon." },
+              "reply": { "text": "这句话比什么礼物都好。", "en": "That's better than any gift." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你朋友能看懂你写的话吗？", "en": "Can your friend read what you wrote?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "能，她也学过汉语。", "en": "Yes, she studied Chinese too." },
+              "reply": { "text": "那她可以用汉语给你写回信了。", "en": "Then she can write back in Chinese." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想用两种语言写。", "en": "I'd like to write in both languages." },
+              "reply": { "text": "好办法，卡片后面还有地方。", "en": "Good idea. There's still room on the back." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-card-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "A New Year’s card",
+      "speaker": "Workshop host",
+      "focus": [
+        "año",
+        "tarjeta",
+        "escribir",
+        "familia",
+        "rojo"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Se acerca el Año Nuevo. ¿Qué tipo de tarjeta quieres hacer?", "en": "New Year's coming. What kind of card would you like to make?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero una tarjeta de color rojo.", "en": "I'd like to make a red card." },
+              "reply": { "text": "Muy bien, tienes el papel rojo a tu izquierda.", "en": "OK, the red paper's on your left." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero dibujar a mi familia.", "en": "I want to draw my family on it." },
+              "reply": { "text": "Entonces puedes usar este papel más grande.", "en": "Then you can use this larger piece of paper." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Qué color queda bien para escribir sobre papel rojo?", "en": "What color looks good for writing on red paper?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Creo que el blanco queda muy bien.", "en": "I think white looks nice." },
+              "reply": { "text": "Prueba a escribir una palabra.", "en": "Try writing one word first." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Puedo usar el negro?", "en": "Can I use black?" },
+              "reply": { "text": "Claro, aquí tienes el rotulador negro.", "en": "Of course, here's the black marker." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿A quién vas a dibujar en el centro?", "en": "Who will you draw in the middle?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "A mi padre y a mi madre.", "en": "My dad and my mom." },
+              "reply": { "text": "Puedes dibujarte a su lado.", "en": "You can draw yourself next to them." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "A mi hermana pequeña. Tiene tres años.", "en": "My little sister. She's three this year." },
+              "reply": { "text": "¡Dibújale una sonrisa enorme!", "en": "Give her a great big smile!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿A quién le vas a regalar la tarjeta?", "en": "Who is this card for?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "A mis abuelos.", "en": "My grandparents." },
+              "reply": { "text": "Seguro que les encantará leer lo que escribas.", "en": "They'll be delighted to read what you write." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "A una amiga que vive en otro país.", "en": "A friend who lives abroad." },
+              "reply": { "text": "Entonces tienes que enviarla pronto.", "en": "Then you'll need to mail it soon." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Qué te gustaría decirles?", "en": "What would you most like to tell them?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Feliz Año Nuevo y mucha salud!", "en": "Happy New Year and good health!" },
+              "reply": { "text": "Muy bien, no te olvides de firmar abajo.", "en": "Good, remember to sign at the bottom." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero decirles que pronto volveré a casa a verlos.", "en": "I want to tell them I'll be home to see them soon." },
+              "reply": { "text": "Eso es mejor que cualquier regalo.", "en": "That's better than any gift." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Tu amiga entiende lo que has escrito?", "en": "Can your friend read what you wrote?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ella también ha estudiado español.", "en": "Yes, she studied Spanish too." },
+              "reply": { "text": "Entonces puede contestarte en español.", "en": "Then she can reply in Spanish." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero escribir en los dos idiomas.", "en": "I'd like to write in both languages." },
+              "reply": { "text": "Buena idea. Aún queda espacio detrás.", "en": "Good idea. There's still room on the back." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-museum-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "The museum of everyday things",
+      "speaker": "Museum guide",
+      "focus": [
+        "故事",
+        "以前",
+        "历史",
+        "介绍",
+        "选择"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "我们正在为城市博物馆收集普通人的故事。你带来了什么？", "en": "We're collecting ordinary people's stories for the city museum. What have you brought?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "一张旧电影票，是我父母第一次一起看电影时买的。", "en": "An old ticket from the first movie my parents saw together." },
+              "reply": { "text": "上面的字已经有点儿看不清了。", "en": "The print is getting hard to read." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我爷爷以前每天早上听新闻用的收音机。", "en": "The radio my grandfather used to listen to the news every morning." },
+              "reply": { "text": "现在已经很少见到这样的收音机了。", "en": "You rarely see radios like this anymore." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "这家电影院还在吗？", "en": "Is that movie theater still open?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "还在，就在现在的地铁站旁边。", "en": "Yes, it's next to the new subway station." },
+              "reply": { "text": "那我们可以带大家去看看这个地方。", "en": "Then we could show visitors the place." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不在了，但是妈妈还记得那天发生的事。", "en": "No, but my mother still remembers what happened that day." },
+              "reply": { "text": "如果她愿意，我们很想听她讲一讲。", "en": "If she's willing, we'd love to hear her tell the story." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你对这台收音机最深的印象是什么？", "en": "What stands out most in your memory about this radio?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "以前这条街上的人都来我家门口听新闻。", "en": "People on our street used to gather at our door to hear the news." },
+              "reply": { "text": "原来你家门口也是大家见面的地方。", "en": "So your doorstep was a meeting place." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "新闻结束以后，爷爷总会跟我说说他的想法。", "en": "After the news, my grandfather always told me what he thought." },
+              "reply": { "text": "你一定记得他当时说话的声音。", "en": "You must remember the sound of his voice." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "如果要介绍那个地方，你希望大家先看到什么？", "en": "If you were introducing that place, what would you like visitors to see first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "一张老地图，让大家看看这条街的变化。", "en": "An old map so people can see how the street has changed." },
+              "reply": { "text": "我们可以把以前和现在的地图放在一起。", "en": "We could put the old and current maps side by side." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我希望先放一段录像，让大家听听街上的声音。", "en": "I'd start with a video so people could hear the sounds of the street." },
+              "reply": { "text": "用声音把大家带回去，这个办法好。", "en": "What a good idea to take people back in time through sound." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "如果要把这个故事留下来，你会选择什么办法？", "en": "How would you choose to preserve that story?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "把家里人说过的话写在照片下面。", "en": "I'd write my family's words below a photo." },
+              "reply": { "text": "这样每个来看照片的人都能读到。", "en": "Then everyone who sees the photo can read them." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想自己讲一遍，录下来给大家听。", "en": "I'd like to tell it myself and record it for people to hear." },
+              "reply": { "text": "好，我带你去一个安静的房间。", "en": "OK, I'll take you to a quiet room." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "旁边还可以写一句话。你想给大家留个什么问题？", "en": "There's room for one more sentence beside it. What question would you leave visitors with?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "“你还记得自己小时候住的那条街吗？”", "en": "“Do you remember the street where you lived as a child?”" },
+              "reply": { "text": "那我在下面留点儿地方，请大家写上街道的名字。", "en": "I'll leave space below for people to write their street's name." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "“如果只能留下一样东西，你会选什么？”", "en": "“If you could keep just one object, which would you choose?”" },
+              "reply": { "text": "这倒让我想起了爸爸的旧手表。", "en": "That made me think of my father's old watch." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "最后还需要一句介绍。你希望大家听到什么？", "en": "We still need a line to introduce the story. What would you like people to hear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "“这是我们家的故事，也是这座城市的历史。”", "en": "“This is my family's story and part of this city's history.”" },
+              "reply": { "text": "好，我们就用这句话开始。", "en": "Great, we'll open with that line." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "“请闭上眼睛，听听以前的声音。”", "en": "“Close your eyes and listen to the sounds of the past.”" },
+              "reply": { "text": "那我把灯关小一点儿，让大家好好听。", "en": "Then I'll dim the lights so everyone can listen closely." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-museum-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "The museum of everyday things",
+      "speaker": "Museum guide",
+      "focus": [
+        "museo",
+        "historia",
+        "entrada",
+        "radio",
+        "ciudad"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Estamos reuniendo historias de gente corriente para el museo de la ciudad. ¿Qué nos has traído?", "en": "We're collecting ordinary people's stories for the city museum. What have you brought?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Una entrada de la primera película que vieron juntos mis padres.", "en": "An old ticket from the first movie my parents saw together." },
+              "reply": { "text": "Las letras ya casi no se leen.", "en": "The print is getting hard to read." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "La radio que usaba mi abuelo para escuchar las noticias cada mañana.", "en": "The radio my grandfather used to listen to the news every morning." },
+              "reply": { "text": "Ya casi no se ven radios como esta.", "en": "You rarely see radios like this anymore." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Sigue abierto ese cine?", "en": "Is that movie theater still open?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, está junto a la nueva estación de metro.", "en": "Yes, it's next to the new subway station." },
+              "reply": { "text": "Entonces podríamos enseñarles ese lugar a los visitantes.", "en": "Then we could show visitors the place." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Ya no, pero mi madre todavía recuerda lo que pasó aquel día.", "en": "No, but my mother still remembers what happened that day." },
+              "reply": { "text": "Si le apetece, nos encantaría que nos lo contara.", "en": "If she's willing, we'd love to hear her tell the story." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Qué es lo que más recuerdas de esa radio?", "en": "What stands out most in your memory about this radio?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Antes los vecinos de la calle se reunían en nuestra puerta para oír las noticias.", "en": "People on our street used to gather at our door to hear the news." },
+              "reply": { "text": "Así que vuestra puerta era un punto de encuentro.", "en": "So your doorstep was a meeting place." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Cuando terminaban las noticias, mi abuelo siempre me contaba lo que pensaba.", "en": "After the news, my grandfather always told me what he thought." },
+              "reply": { "text": "Seguro que recuerdas cómo sonaba su voz.", "en": "You must remember the sound of his voice." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Si tuvieras que presentar ese lugar, ¿qué te gustaría que viera primero el público?", "en": "If you were introducing that place, what would you like visitors to see first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un mapa antiguo para que se vea cómo ha cambiado la calle.", "en": "An old map so people can see how the street has changed." },
+              "reply": { "text": "Podemos poner juntos el mapa de antes y el de ahora.", "en": "We could put the old and current maps side by side." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Empezaría con un vídeo para que se oigan los sonidos de la calle.", "en": "I'd start with a video so people could hear the sounds of the street." },
+              "reply": { "text": "Qué buena idea llevar al público al pasado a través del sonido.", "en": "What a good idea to take people back in time through sound." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "Si pudieras conservar esa historia, ¿qué formato elegirías?", "en": "How would you choose to preserve that story?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Escribiría debajo de una foto las palabras de mi familia.", "en": "I'd write my family's words below a photo." },
+              "reply": { "text": "Así todos los que vean la foto podrán leerlas.", "en": "Then everyone who sees the photo can read them." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gustaría contarla yo y grabarla para que la gente la escuche.", "en": "I'd like to tell it myself and record it for people to hear." },
+              "reply": { "text": "Bien, te llevaré a una sala tranquila.", "en": "OK, I'll take you to a quiet room." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Cabe una frase más al lado. ¿Qué pregunta les dejarías a los visitantes?", "en": "There's room for one more sentence beside it. What question would you leave visitors with?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "«¿Recuerdas la calle donde vivías de niño?»", "en": "“Do you remember the street where you lived as a child?”" },
+              "reply": { "text": "Dejaré espacio debajo para que escriban el nombre de la calle.", "en": "I'll leave space below for people to write their street's name." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "«Si solo pudieras guardar un objeto, ¿cuál elegirías?»", "en": "“If you could keep just one object, which would you choose?”" },
+              "reply": { "text": "Eso me ha hecho pensar en el viejo reloj de mi padre.", "en": "That made me think of my father's old watch." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Nos falta una frase de presentación. ¿Qué quieres que oiga el público?", "en": "We still need a line to introduce the story. What would you like people to hear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "«Esta es la historia de mi familia y también la de esta ciudad».", "en": "“This is my family's story and part of this city's history.”" },
+              "reply": { "text": "Muy bien, empezaremos con esa frase.", "en": "Great, we'll open with that line." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "«Cierra los ojos y escucha cómo sonaba la vida de antes».", "en": "“Close your eyes and listen to what life used to sound like.”" },
+              "reply": { "text": "Entonces bajaré un poco la luz para que todos puedan escuchar con atención.", "en": "Then I'll dim the lights so everyone can listen closely." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": "shopping",
+  "title": "At the shops",
+  "icon": "🛍️",
+  "stories": [
+    {
+      "id": "shopping-fruit-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "A bag of fruit",
+      "speaker": "Fruit seller",
+      "focus": [
+        "水果",
+        "苹果",
+        "多少",
+        "钱",
+        "买"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你想买什么水果？", "en": "What fruit would you like to buy?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想买苹果。", "en": "I'd like some apples." },
+              "reply": { "text": "今天的苹果很大。", "en": "The apples are big today." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "有小的西瓜吗？", "en": "Do you have any small watermelons?" },
+              "reply": { "text": "有，你看这个。", "en": "Yes, look at this one." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "一个苹果三块钱。你要几个？", "en": "Apples are three yuan each. How many would you like?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "两个，给你六块。", "en": "Two. Here's six yuan." },
+              "reply": { "text": "好，一个大的，一个小的。", "en": "OK, a big one and a small one." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我有九块钱，能买三个吗？", "en": "I have nine yuan. Can I buy three?" },
+              "reply": { "text": "能，正好九块。", "en": "Yes, that's exactly nine yuan." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "这个大小怎么样？", "en": "How's the size of this one?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "很好，多少钱？", "en": "It's fine. How much is it?" },
+              "reply": { "text": "十块钱。", "en": "Ten yuan." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "还是太大了。", "en": "It's still too big." },
+              "reply": { "text": "那给你这个小的，六块钱。", "en": "Then take this smaller one for six yuan." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你在哪儿吃？", "en": "Where will you eat the fruit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我回家吃。", "en": "At home." },
+              "reply": { "text": "那我给你一个袋子。", "en": "I'll give you a bag, then." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我现在就想吃。", "en": "I'd like to eat it now." },
+              "reply": { "text": "我帮你洗一下。", "en": "I'll wash it for you." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "还要买点儿什么吗？", "en": "Would you like anything else?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我还要一瓶水。", "en": "A bottle of water too." },
+              "reply": { "text": "水在袋子里了。", "en": "The water's in the bag now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "不要了，谢谢。", "en": "Nothing else, thanks." },
+              "reply": { "text": "好，水果给你。再见！", "en": "All right. Here's your fruit. Bye!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你想坐这儿吃吗？", "en": "Would you like to eat here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好，谢谢你！", "en": "Yes, thank you!" },
+              "reply": { "text": "这把椅子给你。", "en": "Here's a chair for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我去找我的朋友。", "en": "I'm going to find my friend." },
+              "reply": { "text": "他就在那儿等你呢！", "en": "He's right over there waiting for you!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-fruit-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "A bag of fruit",
+      "speaker": "Fruit seller",
+      "focus": [
+        "fruta",
+        "manzana",
+        "agua",
+        "bolsa",
+        "comprar"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Qué fruta quieres comprar?", "en": "What fruit would you like to buy?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero manzanas.", "en": "I'd like some apples." },
+              "reply": { "text": "Hoy las manzanas son grandes.", "en": "The apples are big today." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Hay sandías pequeñas?", "en": "Do you have any small watermelons?" },
+              "reply": { "text": "Sí, mira esta.", "en": "Yes, look at this one." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Cada manzana cuesta un euro. ¿Cuántas quieres?", "en": "Apples are one euro each. How many would you like?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Dos. Aquí tienes dos euros.", "en": "Two. Here's two euros." },
+              "reply": { "text": "Vale, una grande y una pequeña.", "en": "OK, a big one and a small one." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Tengo tres euros. ¿Puedo comprar tres?", "en": "I have three euros. Can I buy three?" },
+              "reply": { "text": "Sí, son tres euros justos.", "en": "Yes, that's exactly three euros." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Qué tal el tamaño de esta?", "en": "How's the size of this one?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Muy bien. ¿Cuánto cuesta?", "en": "It's fine. How much is it?" },
+              "reply": { "text": "Cuesta cuatro euros.", "en": "Four euros." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sigue siendo demasiado grande.", "en": "It's still too big." },
+              "reply": { "text": "Entonces te doy esta más pequeña. Son dos euros.", "en": "Then take this smaller one for two euros." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Dónde vas a comer la fruta?", "en": "Where will you eat the fruit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "En casa.", "en": "At home." },
+              "reply": { "text": "Te doy una bolsa.", "en": "I'll give you a bag, then." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero comerla ahora.", "en": "I'd like to eat it now." },
+              "reply": { "text": "Te la lavo.", "en": "I'll wash it for you." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Quieres algo más?", "en": "Would you like anything else?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Una botella de agua también.", "en": "A bottle of water too." },
+              "reply": { "text": "El agua ya está en la bolsa.", "en": "The water's in the bag now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Nada más, gracias.", "en": "Nothing else, thanks." },
+              "reply": { "text": "Muy bien. Aquí tienes la fruta. ¡Adiós!", "en": "All right. Here's your fruit. Bye!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Quieres comer aquí?", "en": "Would you like to eat here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¡gracias!", "en": "Yes, thank you!" },
+              "reply": { "text": "Esta silla es para ti.", "en": "Here's a chair for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Voy a buscar a mi amigo.", "en": "I'm going to find my friend." },
+              "reply": { "text": "¡Está ahí, esperándote!", "en": "He's right over there waiting for you!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-shirt-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "The shirt in the window",
+      "speaker": "Shop assistant",
+      "focus": [
+        "衣服",
+        "颜色",
+        "穿",
+        "白",
+        "便宜"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你想看看窗户边的这件衣服吗？", "en": "Would you like to see this shirt by the window?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "想，有别的颜色吗？", "en": "Yes. Do you have it in another color?" },
+              "reply": { "text": "有白的，也有红的。", "en": "We have it in white and red." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "这件多少钱？", "en": "How much is this one?" },
+              "reply": { "text": "这件八十元。", "en": "This one's eighty yuan." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你平时喜欢穿什么颜色？", "en": "What color do you usually wear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我常穿白色的。", "en": "I often wear white." },
+              "reply": { "text": "这件白的有两个小口袋。", "en": "This white one has two little pockets." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想试试红的。", "en": "I'd like to try the red one on." },
+              "reply": { "text": "好的，右边可以试穿。", "en": "Sure, the fitting room is on the right." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "旁边这件便宜二十元。你看呢？", "en": "The one next to it is twenty yuan cheaper. What do you think?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我喜欢便宜的这件。", "en": "I prefer the cheaper one." },
+              "reply": { "text": "那就是六十元。", "en": "That's sixty yuan, then." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "第一件更好看。", "en": "I think the first one looks nicer." },
+              "reply": { "text": "是啊，上面还有一只小猫。", "en": "Yes, it even has a little cat on it." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "这件是你自己穿，还是送人？", "en": "Is the shirt for you or is it a gift?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我自己穿。", "en": "It's for me." },
+              "reply": { "text": "你可以再看看大小。", "en": "You can check the size again." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想送给我姐姐。", "en": "I'd like to give it to my older sister." },
+              "reply": { "text": "我们有好看的礼盒。", "en": "We have some lovely gift boxes." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "穿着怎么样？", "en": "How does it fit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有点儿长。", "en": "It's a little long on me." },
+              "reply": { "text": "我给你拿一件短一点的。", "en": "I'll bring you a shorter one." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "大小正好。我就穿着走吧。", "en": "It fits perfectly. I'll wear it out." },
+              "reply": { "text": "好，我帮你把旧衣服装起来。", "en": "OK, I'll put your old shirt in a bag." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "要把价格拿掉吗？", "en": "Would you like me to take the price tag off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "要，她今天过生日。", "en": "Yes, it's her birthday today." },
+              "reply": { "text": "那我再送你一张生日卡。", "en": "I'll give you a birthday card too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "先别拿掉，可能得换一件。", "en": "Leave it for now. I might have to exchange it." },
+              "reply": { "text": "没问题，带上小票就行。", "en": "No problem. Just bring the receipt." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-shirt-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "The shirt in the window",
+      "speaker": "Shop assistant",
+      "focus": [
+        "camisa",
+        "color",
+        "blanca",
+        "precio",
+        "regalo"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Quieres ver la camisa del escaparate?", "en": "Would you like to see the shirt in the window?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¿la tienes en otro color?", "en": "Yes. Do you have it in another color?" },
+              "reply": { "text": "La tengo en blanco y en rojo.", "en": "We have it in white and red." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Qué precio tiene?", "en": "How much is this one?" },
+              "reply": { "text": "Esta cuesta veinte euros.", "en": "This one's twenty euros." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Qué color sueles llevar?", "en": "What color do you usually wear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Suelo llevar camisas blancas.", "en": "I usually wear white shirts." },
+              "reply": { "text": "Esta blanca tiene dos bolsillos pequeños.", "en": "This white one has two little pockets." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gustaría probarme la roja.", "en": "I'd like to try the red one on." },
+              "reply": { "text": "Claro, el probador está a la derecha.", "en": "Sure, the fitting room is on the right." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "Esta de aquí cuesta cinco euros menos. ¿Qué te parece?", "en": "This one here is five euros cheaper. What do you think?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Me gusta más la barata.", "en": "I prefer the cheaper one." },
+              "reply": { "text": "Entonces son quince euros.", "en": "That's fifteen euros, then." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "La primera me parece más bonita.", "en": "I think the first one looks nicer." },
+              "reply": { "text": "Sí, y lleva un gatito bordado.", "en": "Yes, and it has a little cat embroidered on it." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿La quieres para ti o es un regalo?", "en": "Is the shirt for you or is it a gift?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Es para mí.", "en": "It's for me." },
+              "reply": { "text": "Puedes comprobar la talla otra vez.", "en": "You can check the size again." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero regalársela a mi hermana mayor.", "en": "I'd like to give it to my older sister." },
+              "reply": { "text": "Tenemos cajas de regalo muy bonitas.", "en": "We have some lovely gift boxes." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Cómo te queda?", "en": "How does it fit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Me queda un poco larga.", "en": "It's a little long on me." },
+              "reply": { "text": "Te traigo una más corta.", "en": "I'll bring you a shorter one." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me queda perfecta. Me la llevo puesta.", "en": "It fits perfectly. I'll wear it out." },
+              "reply": { "text": "Vale, te guardo la otra camisa en una bolsa.", "en": "OK, I'll put your old shirt in a bag." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Quieres que quite el precio?", "en": "Would you like me to take the price tag off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, hoy es su cumpleaños.", "en": "Yes, it's her birthday today." },
+              "reply": { "text": "Te regalo también una tarjeta de cumpleaños.", "en": "I'll give you a birthday card too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "De momento no. Quizá tenga que cambiarla.", "en": "Leave it for now. I might have to exchange it." },
+              "reply": { "text": "Sin problema. Solo necesitas el recibo.", "en": "No problem. Just bring the receipt." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-note-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "A note in a used book",
+      "speaker": "Bookseller",
+      "focus": [
+        "旧",
+        "发现",
+        "画",
+        "信",
+        "以前"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你在这本旧书里发现了什么？", "en": "What did you find in that secondhand book?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "一张孩子画的画，背后还有名字。", "en": "A child's drawing with a name on the back." },
+              "reply": { "text": "这座小桥我好像见过。", "en": "I think I've seen that little bridge before." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "有一封信，好像还没寄出去。", "en": "A letter that seems to have never been sent." },
+              "reply": { "text": "信封上写着我们店以前的地址。", "en": "The envelope has our shop's old address on it." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你看，桥边的房子像不像我们店？", "en": "Doesn't the house by the bridge look like our shop?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "像，连窗户的颜色都一样。", "en": "Yes, even the windows are the same color." },
+              "reply": { "text": "那一定是搬家以前画的。", "en": "It must have been drawn before we moved." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我觉得那是一家饭馆。", "en": "I think it's a restaurant." },
+              "reply": { "text": "对了，我们以前就在饭馆楼上！", "en": "Of course! We used to be right above the restaurant." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你在哪一页找到这封信的？", "en": "What page did you find the letter on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "在讲这条街的那一页。", "en": "On the page about this street." },
+              "reply": { "text": "那一段是我爸爸写的。", "en": "My father wrote that paragraph." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "在最后一页，旁边还有一张照片。", "en": "On the last page, next to a photo." },
+              "reply": { "text": "照片上那个人就是我爸爸。", "en": "That's my father in the photo." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "我想把它还给原来的主人。你觉得怎么找比较好？", "en": "I'd like to give it back to the person who left it here. How could we find them?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "先问问你爸爸吧。", "en": "I'd ask your father first." },
+              "reply": { "text": "好，我现在就给他打电话。", "en": "Good idea. I'll call him right now." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "可以在店里写个小通知。", "en": "You could put up a notice in the shop." },
+              "reply": { "text": "好，先不写名字，让别人自己说。", "en": "OK. I'll leave out the name so they can tell me what it is." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "我爸爸想起来了！他能联系到那位客人。你还要买这本书吗？", "en": "My father remembers! He can contact that customer. Do you still want the book?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "要，就买这本。麻烦你把东西还给他。", "en": "Yes, I'll take this one. Please return what we found." },
+              "reply": { "text": "放心，我已经放好了。", "en": "Don't worry, I've put it somewhere safe." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "先留给他吧。我买一本新的。", "en": "Let's leave this copy for them. I'll buy a new one." },
+              "reply": { "text": "新书里还有一张这条街的地图。", "en": "The new edition even includes a map of this street." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "通知上写什么才能让人认出来？", "en": "What would you put in the notice so they'll recognize it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "写上书名和买书的地方。", "en": "The book title and where it was bought." },
+              "reply": { "text": "好，我会写清楚是以前那家店。", "en": "OK, I'll make it clear it was the old shop." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "画出以前那家店吧，老客人都认识。", "en": "Draw the old shop. Our regulars will recognize it." },
+              "reply": { "text": "好，我还记得门口那棵大树！", "en": "Of course! I still remember the huge tree by the door." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-note-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "A note in a used book",
+      "speaker": "Bookseller",
+      "focus": [
+        "libro",
+        "dibujo",
+        "carta",
+        "página",
+        "buscar"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Qué has encontrado dentro de ese libro de segunda mano?", "en": "What did you find in that secondhand book?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un dibujo infantil con un nombre detrás.", "en": "A child's drawing with a name on the back." },
+              "reply": { "text": "Me suena ese puente.", "en": "I think I've seen that little bridge before." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Una carta que parece que nunca se llegó a enviar.", "en": "A letter that seems to have never been sent." },
+              "reply": { "text": "En el sobre figura la antigua dirección de la tienda.", "en": "The envelope has our shop's old address on it." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿No se parece a nuestra tienda la casa que hay junto al puente?", "en": "Doesn't the house by the bridge look like our shop?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, hasta las ventanas son del mismo color.", "en": "Yes, even the windows are the same color." },
+              "reply": { "text": "Entonces debieron de dibujarla antes de la mudanza.", "en": "It must have been drawn before we moved." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Yo diría que es un restaurante.", "en": "I think it's a restaurant." },
+              "reply": { "text": "¡Claro! Antes estábamos justo encima del restaurante.", "en": "Of course! We used to be right above the restaurant." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿En qué página has encontrado la carta?", "en": "What page did you find the letter on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "En la página que habla de esta calle.", "en": "On the page about this street." },
+              "reply": { "text": "Ese párrafo lo escribió mi padre.", "en": "My father wrote that paragraph." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "En la última. Al lado había una foto.", "en": "On the last page, next to a photo." },
+              "reply": { "text": "El de la foto es mi padre.", "en": "That's my father in the photo." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Me gustaría devolvérselo a quien lo dejó aquí. ¿Cómo podríamos buscar a esa persona?", "en": "I'd like to give it back to the person who left it here. How could we find them?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Yo se lo preguntaría primero a tu padre.", "en": "I'd ask your father first." },
+              "reply": { "text": "Buena idea. Lo llamo ahora mismo.", "en": "Good idea. I'll call him right now." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Podrías poner un aviso en la tienda.", "en": "You could put up a notice in the shop." },
+              "reply": { "text": "Vale. Omitiré el nombre para que me lo digan ellos.", "en": "OK. I'll leave out the name so they can tell me what it is." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¡Mi padre se acuerda! Puede ponerse en contacto con esa persona. ¿Sigues queriendo el libro?", "en": "My father remembers! He can contact that customer. Do you still want the book?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, me llevo este. Te encargo que le devuelvas lo que encontramos.", "en": "Yes, I'll take this one. Please return what we found." },
+              "reply": { "text": "Descuida, ya lo he guardado en un lugar seguro.", "en": "Don't worry, I've put it somewhere safe." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Prefiero dejarle este ejemplar. Compraré uno nuevo.", "en": "Let's leave this copy for them. I'll buy a new one." },
+              "reply": { "text": "La edición nueva incluye un plano de esta calle.", "en": "The new edition even includes a map of this street." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Qué pondrías en el aviso para que lo reconozcan?", "en": "What would you put in the notice so they'll recognize it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "El título del libro y el lugar donde se compró.", "en": "The book title and where it was bought." },
+              "reply": { "text": "Bien, aclararé que se trata de la tienda antigua.", "en": "OK, I'll make it clear it was the old shop." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Dibuja la tienda antigua. Los clientes de siempre la reconocerán.", "en": "Draw the old shop. Our regulars will recognize it." },
+              "reply": { "text": "¡Claro! Todavía recuerdo el árbol enorme de la entrada.", "en": "Of course! I still remember the huge tree by the door." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

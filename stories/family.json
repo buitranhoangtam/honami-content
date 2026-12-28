@@ -1,0 +1,727 @@
+{
+  "id": "family",
+  "title": "At home",
+  "icon": "🏠",
+  "stories": [
+    {
+      "id": "family-cat-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Where’s the cat?",
+      "speaker": "Dad",
+      "focus": [
+        "猫",
+        "看见",
+        "桌子",
+        "妈妈",
+        "家"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你看见我们家的小猫了吗？", "en": "Have you seen our cat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我看见它在桌子下面。", "en": "I saw it under the table." },
+              "reply": { "text": "我去看看。", "en": "I'll take a look." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有。妈妈在家吗？", "en": "No. Is Mom at home?" },
+              "reply": { "text": "在，她在看电视。", "en": "Yes, she's watching TV." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "桌子下面有两只鞋。猫呢？", "en": "There are two shoes under the table. Where's the cat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看，在椅子上！", "en": "Look, it's on the chair!" },
+              "reply": { "text": "那是你的白衣服。", "en": "That's your white shirt." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我听见它叫了！", "en": "I can hear it meowing!" },
+              "reply": { "text": "我也听见了，在这儿！", "en": "I hear it too! Over here!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "妈妈说小猫在睡觉。我们去哪儿看？", "en": "Mom says the cat's asleep. Where shall we look?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "去我的房间看看。", "en": "Let's check my room." },
+              "reply": { "text": "门开着呢。", "en": "The door's open." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "看看电视后面。", "en": "Look behind the TV." },
+              "reply": { "text": "那儿有个大箱子。", "en": "There's a big box there." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你听，箱子里有什么？", "en": "Listen. What's in the box?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "小猫！我来开箱子。", "en": "The cat! I'll open the box." },
+              "reply": { "text": "真的是它！", "en": "It really is him!" },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我不知道。爸爸，你看看。", "en": "I don't know. Dad, you look." },
+              "reply": { "text": "快来看，小猫在里面！", "en": "Come look! The cat's in there!" },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "它出来了。它想做什么？", "en": "It's come out. What does it want to do?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "它想喝水。", "en": "It wants some water." },
+              "reply": { "text": "我给它一点儿水。", "en": "I'll give it some water." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "它想和我玩。", "en": "It wants to play with me." },
+              "reply": { "text": "看，它就坐在你脚边。", "en": "Look, it's sitting at your feet." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "它还在睡。我们现在做什么？", "en": "It's still asleep. What shall we do now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我们去喝牛奶吧。", "en": "Let's have some milk." },
+              "reply": { "text": "好，给妈妈也拿一杯。", "en": "OK, let's get a glass for Mom too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想在这儿看书。", "en": "I'd like to read here." },
+              "reply": { "text": "好，我也坐在这儿。", "en": "OK, I'll sit here too." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family-cat-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Where’s the cat?",
+      "speaker": "Dad",
+      "focus": [
+        "gato",
+        "mesa",
+        "casa",
+        "mamá",
+        "leche"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Has visto al gato de casa?", "en": "Have you seen our cat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Lo he visto debajo de la mesa.", "en": "I saw it under the table." },
+              "reply": { "text": "Voy a mirar.", "en": "I'll take a look." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No. ¿Está mamá en casa?", "en": "No. Is Mom at home?" },
+              "reply": { "text": "Sí, está viendo la tele.", "en": "Yes, she's watching TV." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Hay dos zapatos debajo de la mesa. ¿Y el gato?", "en": "There are two shoes under the table. Where's the cat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Mira, está en la silla!", "en": "Look, it's on the chair!" },
+              "reply": { "text": "Eso es tu camisa blanca.", "en": "That's your white shirt." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¡Oigo al gato!", "en": "I can hear it meowing!" },
+              "reply": { "text": "¡Yo también lo oigo! ¡Por aquí!", "en": "I hear it too! Over here!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "Mamá dice que el gato está durmiendo. ¿Dónde miramos?", "en": "Mom says the cat's asleep. Where shall we look?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Vamos a mi habitación.", "en": "Let's check my room." },
+              "reply": { "text": "La puerta está abierta.", "en": "The door's open." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mira detrás de la tele.", "en": "Look behind the TV." },
+              "reply": { "text": "Hay una caja grande allí.", "en": "There's a big box there." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Escucha. ¿Qué hay en la caja?", "en": "Listen. What's in the box?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡El gato! Yo abro la caja.", "en": "The cat! I'll open the box." },
+              "reply": { "text": "¡Sí, es él!", "en": "It really is him!" },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No lo sé. Papá, mira tú.", "en": "I don't know. Dad, you look." },
+              "reply": { "text": "¡Ven a ver! ¡El gato está dentro!", "en": "Come look! The cat's in there!" },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Ya ha salido. ¿Qué quiere hacer?", "en": "It's come out. What does it want to do?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiere beber agua.", "en": "It wants some water." },
+              "reply": { "text": "Le doy un poco de agua.", "en": "I'll give it some water." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiere jugar conmigo.", "en": "It wants to play with me." },
+              "reply": { "text": "Mira, está a tus pies.", "en": "Look, it's sitting at your feet." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Sigue dormido. ¿Qué hacemos ahora?", "en": "It's still asleep. What shall we do now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Vamos a tomar leche.", "en": "Let's have some milk." },
+              "reply": { "text": "Sí, y un vaso para mamá también.", "en": "OK, let's get a glass for Mom too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero leer aquí.", "en": "I'd like to read here." },
+              "reply": { "text": "Vale, yo también me siento aquí.", "en": "OK, I'll sit here too." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family-call-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "A call at midnight",
+      "speaker": "Older sister",
+      "focus": [
+        "生日",
+        "爸爸",
+        "手机",
+        "唱歌",
+        "快乐"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "爸爸那边快到十二点了。怎么祝他生日快乐？", "en": "It's nearly midnight where Dad is. How shall we wish him a happy birthday?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我们一起给他打电话吧。", "en": "Let's call him together." },
+              "reply": { "text": "好，用我的手机。", "en": "OK, let's use my phone." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "先给他发一张照片吧。", "en": "Let's send him a photo first." },
+              "reply": { "text": "我手机里有很多照片。", "en": "I have plenty of photos on my phone." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "电话通了，谁先说？", "en": "He's picked up. Who goes first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "你先说，我来唱歌。", "en": "You speak first. I'll sing." },
+              "reply": { "text": "好，他最喜欢听你唱歌。", "en": "OK, he loves hearing you sing." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我们一起说吧。", "en": "Let's say it together." },
+              "reply": { "text": "一，二，三！爸爸，生日快乐！", "en": "One, two, three! Happy birthday, Dad!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你喜欢哪一张？", "en": "Which one do you like best?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我们小时候和爸爸一起游泳的那张。", "en": "The one of us swimming with Dad when we were little." },
+              "reply": { "text": "他发了个笑脸，又打电话来了！", "en": "He sent a smiley face and now he's calling!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "就发今天晚上吃饭的照片吧。", "en": "Send the photo from dinner tonight." },
+              "reply": { "text": "发过去了！他给我们打电话了。", "en": "Sent! He's calling us." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "爸爸问我们给他准备了什么。现在告诉他吗？", "en": "Dad wants to know what we've prepared for him. Shall we tell him now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "告诉他吧，我们买了回家的车票。", "en": "Yes, tell him we've bought tickets to come home." },
+              "reply": { "text": "听，他高兴得唱起歌来了！", "en": "Listen! He's so happy he's started singing!" },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "别说，明天给他一个惊喜。", "en": "No, let's surprise him tomorrow." },
+              "reply": { "text": "那我只告诉他明天别出门。", "en": "Then I'll just tell him to stay home tomorrow." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "他想去车站接我们。你觉得呢？", "en": "He wants to meet us at the station. What do you think?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好啊，我们十点到。", "en": "Great. We'll arrive at ten." },
+              "reply": { "text": "他说明天九点就去等！", "en": "He says he'll be there from nine!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "让他多睡一会儿吧。", "en": "Let's let him sleep a little longer." },
+              "reply": { "text": "好，我们自己坐车回去。", "en": "OK, we'll take the bus home ourselves." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "明天谁来开门？", "en": "Who'll open the door for us tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "妈妈知道我们要回去。", "en": "Mom knows we're coming home." },
+              "reply": { "text": "对，我现在给她发个消息。", "en": "Right. I'll message her now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我有家里的钥匙。", "en": "I have a key to the house." },
+              "reply": { "text": "太好了，我们可以给他做早饭！", "en": "Great! We can make him breakfast!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family-call-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "A call at midnight",
+      "speaker": "Older sister",
+      "focus": [
+        "cumpleaños",
+        "papá",
+        "móvil",
+        "canción",
+        "noche"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Donde está papá ya es casi medianoche. ¿Cómo le felicitamos por su cumpleaños?", "en": "It's nearly midnight where Dad is. How shall we wish him a happy birthday?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Vamos a llamarlo juntos.", "en": "Let's call him together." },
+              "reply": { "text": "Vale, usamos mi móvil.", "en": "OK, let's use my phone." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Primero vamos a mandarle una foto.", "en": "Let's send him a photo first." },
+              "reply": { "text": "Tengo muchas fotos en el móvil.", "en": "I have plenty of photos on my phone." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Ya ha contestado. ¿Quién habla primero?", "en": "He's picked up. Who goes first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Habla tú primero. Yo canto.", "en": "You speak first. I'll sing." },
+              "reply": { "text": "Vale, le encanta oírte cantar.", "en": "OK, he loves hearing you sing." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos a decirlo a la vez.", "en": "Let's say it together." },
+              "reply": { "text": "¡Uno, dos, tres! ¡Feliz cumpleaños, papá!", "en": "One, two, three! Happy birthday, Dad!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Cuál te gusta más?", "en": "Which one do you like best?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La de cuando éramos pequeños y nadábamos con papá.", "en": "The one of us swimming with Dad when we were little." },
+              "reply": { "text": "¡Mira, ha mandado una sonrisa y ahora nos llama!", "en": "Look, he sent a smile and now he's calling us!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Manda la foto de la cena de esta noche.", "en": "Send the photo from dinner tonight." },
+              "reply": { "text": "¡Ya está! Nos está llamando.", "en": "Sent! He's calling us." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Papá pregunta qué le hemos preparado. ¿Se lo contamos ahora?", "en": "Dad wants to know what we've prepared for him. Shall we tell him now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, dile que hemos comprado los billetes para ir a casa.", "en": "Yes, tell him we've bought tickets to come home." },
+              "reply": { "text": "¡Escucha! Está tan contento que se ha puesto a cantar una canción.", "en": "Listen! He's so happy he's started singing!" },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, mañana le damos una sorpresa.", "en": "No, let's surprise him tomorrow." },
+              "reply": { "text": "Entonces solo le digo que mañana no salga de casa.", "en": "Then I'll just tell him to stay home tomorrow." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Nos quiere recoger en la estación. ¿Qué te parece?", "en": "He wants to meet us at the station. What do you think?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Muy bien. Llegamos a las diez.", "en": "Great. We'll arrive at ten." },
+              "reply": { "text": "¡Dice que va a estar allí desde las nueve!", "en": "He says he'll be there from nine!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mejor que duerma un poco más.", "en": "Let's let him sleep a little longer." },
+              "reply": { "text": "De acuerdo, volvemos en autobús.", "en": "OK, we'll take the bus home ourselves." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Quién nos abre la puerta mañana?", "en": "Who'll open the door for us tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Mamá sabe que vamos a volver.", "en": "Mom knows we're coming home." },
+              "reply": { "text": "Es verdad. Le mando un mensaje ahora.", "en": "Right. I'll message her now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Tengo la llave de casa.", "en": "I have a key to the house." },
+              "reply": { "text": "¡Genial! ¡Podemos prepararle el desayuno!", "en": "Great! We can make him breakfast!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family-recipe-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "Grandma’s missing step",
+      "speaker": "Grandma",
+      "focus": [
+        "厨房",
+        "面条",
+        "忘记",
+        "习惯",
+        "简单"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你在厨房找什么呢？面条快做好了。", "en": "What are you looking for in the kitchen? The noodles are almost ready." },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "奶奶，您以前写的那张食谱还在吗？", "en": "Grandma, do you still have the recipe you wrote years ago?" },
+              "reply": { "text": "在冰箱门上，你看看。", "en": "It's on the fridge door. Take a look." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我在找您做面条用的那个大碗。", "en": "I'm looking for the big bowl you use to make noodles." },
+              "reply": { "text": "你小时候总说那个碗像一条船。", "en": "You always said it looked like a boat when you were little." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "我写的字你还看得清楚吗？", "en": "Can you still read my handwriting?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "前面很清楚，后面怎么没了？", "en": "The start is clear. What happened to the end?" },
+              "reply": { "text": "那天你突然回家，我就忘记写了。", "en": "You came home unexpectedly that day and I forgot to finish it." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "这儿只写了“加水”，加多少呢？", "en": "It just says “add water” here. How much?" },
+              "reply": { "text": "这个我从来不用杯子量。", "en": "I never measure that with a cup." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你拿那个碗做什么？", "en": "What do you need the bowl for?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想自己试试，可是每次水都放多了。", "en": "I want to try making them, but I always add too much water." },
+              "reply": { "text": "原来你还没学会我那个办法。", "en": "So you haven't learned my trick yet." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想知道您用几碗水。", "en": "I want to know how many bowls of water you use." },
+              "reply": { "text": "我只用手就知道够不够。", "en": "I can tell with just my hand if there's enough." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "我习惯慢慢加水，一边加一边用手把面粉拌好。你想试试吗？", "en": "I add water little by little as I mix the dough by hand. Want to try?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "想，您教我怎么知道水够了吧。", "en": "Yes, show me how to tell when there's enough water." },
+              "reply": { "text": "好，你先洗手，我再拿点儿面粉。", "en": "OK, wash your hands and I'll get some more flour." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我先看您做一次，帮您把办法写下来。", "en": "I'd rather watch you do it once and write down the trick." },
+              "reply": { "text": "好，别忘记写上最重要的一步。", "en": "OK. Don't forget to write down the most important step." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "现在面团摸起来怎么样？", "en": "How does the dough feel now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有点儿软，可是已经不粘手了。", "en": "It's a little soft, but it doesn't stick to my hands anymore." },
+              "reply": { "text": "这就对了！没想到这么简单吧？", "en": "That's it! You didn't think it would be this easy, did you?" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "太干了，好多面粉还在碗里。", "en": "It's too dry. There's a lot of flour left in the bowl." },
+              "reply": { "text": "手上放几滴水，再试一次。", "en": "Wet your hands a little and try again." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "最后一步，你打算怎么写？", "en": "What will you write for the last step?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "面团不粘手的时候，就不用再加水了。", "en": "When the dough stops sticking to your hands, stop adding water." },
+              "reply": { "text": "写得很清楚，这次我不会忘记了。", "en": "That's very clear. I won't forget this time." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想写“请家里人一起吃”。", "en": "I want to write “invite the family to eat.”" },
+              "reply": { "text": "你比我写得好。快去叫大家吧！", "en": "You put it better than I could. Go get everyone!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family-recipe-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "Grandma’s missing step",
+      "speaker": "Grandma",
+      "focus": [
+        "receta",
+        "cocina",
+        "agua",
+        "mano",
+        "probar"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Qué buscas en la cocina? Los fideos ya casi están listos.", "en": "What are you looking for in the kitchen? The noodles are almost ready." },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Abuela, ¿todavía tienes la receta que escribiste hace años?", "en": "Grandma, do you still have the recipe you wrote years ago?" },
+              "reply": { "text": "Está en la puerta de la nevera. Échale un vistazo.", "en": "It's on the fridge door. Take a look." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Busco el cuenco grande que usas para preparar los fideos.", "en": "I'm looking for the big bowl you use to make noodles." },
+              "reply": { "text": "Cuando eras peque siempre decías que parecía un barco.", "en": "You always said it looked like a boat when you were little." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Todavía se entiende mi letra?", "en": "Can you still read my handwriting?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "El principio se lee bien. ¿Qué pasó con el final?", "en": "The start is clear. What happened to the end?" },
+              "reply": { "text": "Ese día llegaste de sorpresa y se me olvidó terminarla.", "en": "You came home unexpectedly that day and I forgot to finish it." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Aquí solo pone «añadir agua». ¿Cuánta?", "en": "It just says “add water” here. How much?" },
+              "reply": { "text": "Eso nunca lo mido con una taza.", "en": "I never measure that with a cup." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Para qué necesitas el cuenco?", "en": "What do you need the bowl for?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero probar a hacerlos, pero siempre echo demasiada agua.", "en": "I want to try making them, but I always add too much water." },
+              "reply": { "text": "Entonces aún no conoces mi truco.", "en": "So you haven't learned my trick yet." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero saber cuántos cuencos de agua usas.", "en": "I want to know how many bowls of water you use." },
+              "reply": { "text": "Con la mano me basta para saber si hay suficiente.", "en": "I can tell with just my hand if there's enough." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Suelo añadir el agua poco a poco mientras mezclo la masa a mano. ¿Quieres probar?", "en": "I add water little by little as I mix the dough by hand. Want to try?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, enséñame a saber cuándo tiene suficiente agua.", "en": "Yes, show me how to tell when there's enough water." },
+              "reply": { "text": "Bien, lávate las manos y yo saco más harina.", "en": "OK, wash your hands and I'll get some more flour." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Prefiero verte hacerlo una vez y apuntar el truco.", "en": "I'd rather watch you do it once and write down the trick." },
+              "reply": { "text": "De acuerdo. No te olvides de apuntar el paso más importante.", "en": "OK. Don't forget to write down the most important step." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Qué notas al tocar la masa?", "en": "How does the dough feel now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Está un poco blanda, pero ya no se pega a las manos.", "en": "It's a little soft, but it doesn't stick to my hands anymore." },
+              "reply": { "text": "¡Eso es! No te imaginabas que fuera tan fácil, ¿verdad?", "en": "That's it! You didn't think it would be this easy, did you?" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Está muy seca. Queda mucha harina en el cuenco.", "en": "It's too dry. There's a lot of flour left in the bowl." },
+              "reply": { "text": "Mójate un poco las manos y vuelve a intentarlo.", "en": "Wet your hands a little and try again." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Cómo vas a describir el último paso?", "en": "What will you write for the last step?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Cuando la masa deje de pegarse a las manos, no añadas más agua.", "en": "When the dough stops sticking to your hands, stop adding water." },
+              "reply": { "text": "Muy claro. Esta vez no se me va a olvidar.", "en": "That's very clear. I won't forget this time." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero poner «invitar a la familia a comer».", "en": "I want to write “invite the family to eat.”" },
+              "reply": { "text": "Lo has escrito mejor que yo. ¡Ve a llamar a todos!", "en": "You put it better than I could. Go get everyone!" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "id": "work",
+  "title": "At work",
+  "icon": "💼",
+  "stories": [
+    {
+      "id": "work-desk-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "My first morning",
+      "speaker": "New colleague",
+      "focus": [
+        "工作",
+        "电脑",
+        "桌子",
+        "水",
+        "上午"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "今天是你第一天来这儿工作吗？", "en": "Is this your first day working here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是，我想找我的桌子。", "en": "Yes, I'm looking for my desk." },
+              "reply": { "text": "来，看看这两张桌子。", "en": "Come look at these two desks." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "是，你也在这儿工作吗？", "en": "Yes. Do you work here too?" },
+              "reply": { "text": "对，我叫小白。", "en": "Yes, my name's Bai." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你想坐哪儿？", "en": "Where would you like to sit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想坐窗户旁边。", "en": "By the window." },
+              "reply": { "text": "好，这儿能看见大树。", "en": "Good. You can see a big tree from here." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我坐你后面吧。", "en": "I'll sit behind you." },
+              "reply": { "text": "好，有问题就问我。", "en": "OK, ask me if you have any questions." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你叫什么名字？", "en": "What's your name?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "叫我小安吧。", "en": "Call me An." },
+              "reply": { "text": "小安，很高兴认识你。", "en": "Nice to meet you, An." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "叫我小李就好。", "en": "You can call me Li." },
+              "reply": { "text": "小李，你的桌子在我前面。", "en": "Li, your desk is in front of mine." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "上午九点才开始工作。现在想做什么？", "en": "We start work at nine in the morning. What would you like to do now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想先开电脑。", "en": "I'd like to turn on the computer." },
+              "reply": { "text": "好，电脑在这儿。", "en": "OK, here's the computer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想先喝点儿水。", "en": "I'd like some water first." },
+              "reply": { "text": "来，水在那边。", "en": "Come on, the water's over there." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "电脑上有你的名字吗？", "en": "Can you see your name on the computer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有，就在这儿。", "en": "Yes, here it is." },
+              "reply": { "text": "太好了，你可以工作了。", "en": "Great, you can start work now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有，只有你的名字。", "en": "No, I only see yours." },
+              "reply": { "text": "对不起，这是我的电脑！", "en": "Sorry, that's my computer!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你有杯子吗？", "en": "Do you have a cup?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有，在我的桌子上。", "en": "Yes, it's on my desk." },
+              "reply": { "text": "我去给你拿。", "en": "I'll go get it for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有，能给我一个吗？", "en": "No. Could I have one?" },
+              "reply": { "text": "给你，写上你的名字吧。", "en": "Here you go. Write your name on it." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-desk-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "My first morning",
+      "speaker": "New colleague",
+      "focus": [
+        "trabajo",
+        "mesa",
+        "ordenador",
+        "agua",
+        "ventana"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Es tu primer día de trabajo aquí?", "en": "Is this your first day working here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, busco mi mesa.", "en": "Yes, I'm looking for my desk." },
+              "reply": { "text": "Ven a ver estas dos mesas.", "en": "Come look at these two desks." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sí. ¿Trabajas aquí también?", "en": "Yes. Do you work here too?" },
+              "reply": { "text": "Sí, me llamo Blanca.", "en": "Yes, my name's Blanca." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Dónde quieres sentarte?", "en": "Where would you like to sit?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Al lado de la ventana.", "en": "By the window." },
+              "reply": { "text": "Bien, desde aquí se ve un árbol grande.", "en": "Good. You can see a big tree from here." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me siento detrás de ti.", "en": "I'll sit behind you." },
+              "reply": { "text": "Vale, si tienes dudas, pregúntame.", "en": "OK, ask me if you have any questions." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Cómo te llamas?", "en": "What's your name?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Llámame Álex.", "en": "Call me Álex." },
+              "reply": { "text": "Mucho gusto, Álex.", "en": "Nice to meet you, Álex." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Puedes llamarme Leo.", "en": "You can call me Leo." },
+              "reply": { "text": "Leo, tu mesa está delante de la mía.", "en": "Leo, your desk is in front of mine." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Empezamos a trabajar a las nueve de la mañana. ¿Qué quieres hacer ahora?", "en": "We start work at nine in the morning. What would you like to do now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero encender el ordenador.", "en": "I'd like to turn on the computer." },
+              "reply": { "text": "Bien, aquí tienes el ordenador.", "en": "OK, here's the computer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero beber un poco de agua.", "en": "I'd like some water first." },
+              "reply": { "text": "Ven, el agua está allí.", "en": "Come on, the water's over there." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Ves tu nombre en el ordenador?", "en": "Can you see your name on the computer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, aquí está.", "en": "Yes, here it is." },
+              "reply": { "text": "Muy bien, ya puedes trabajar.", "en": "Great, you can start work now." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, solo veo tu nombre.", "en": "No, I only see yours." },
+              "reply": { "text": "¡Perdona, este es mi ordenador!", "en": "Sorry, that's my computer!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Tienes un vaso?", "en": "Do you have a cup?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, está en mi mesa.", "en": "Yes, it's on my desk." },
+              "reply": { "text": "Voy a buscarlo.", "en": "I'll go get it for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, ¿me das uno?", "en": "No. Could I have one?" },
+              "reply": { "text": "Toma, escribe tu nombre en el vaso.", "en": "Here you go. Write your name on it." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-shift-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "Can we switch shifts?",
+      "speaker": "Colleague",
+      "focus": [
+        "上班",
+        "帮助",
+        "时间",
+        "医院",
+        "星期"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "星期五你几点上班？我想跟你换一下。", "en": "What time do you start work on Friday? I'd like to swap shifts." },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我早上八点上班。你有事吗？", "en": "I start at eight in the morning. Is something wrong?" },
+              "reply": { "text": "我下午要带孩子去医院。", "en": "I need to take my son to the hospital in the afternoon." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我下午两点上班。你呢？", "en": "I start at two in the afternoon. And you?" },
+              "reply": { "text": "我早上八点上班，可是孩子上午有考试。", "en": "At eight, but my son has an exam in the morning." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你下午有时间吗？", "en": "Are you free in the afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有，我下午没事。", "en": "Yes, I have no plans." },
+              "reply": { "text": "太好了，我可以早上来。", "en": "Great! I can come in the morning." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我四点以后才有时间。", "en": "I'm only free from four." },
+              "reply": { "text": "那两点到四点得找别人。", "en": "Then we need someone from two to four." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你早上能来吗？", "en": "Can you come in the morning?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "能，我可以早点儿起床。", "en": "Yes, I can get up earlier." },
+              "reply": { "text": "谢谢，我下午两点到。", "en": "Thanks. I'll be there at two." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我十点才能到。", "en": "I can't get there until ten." },
+              "reply": { "text": "那还差两个小时。", "en": "That leaves two hours to cover." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "我们现在告诉经理，还是先问问谁能帮忙？", "en": "Shall we tell the manager now or ask who can help first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "先告诉经理吧。", "en": "Let's talk to the manager first." },
+              "reply": { "text": "好，她还在办公室。", "en": "Good, she's still in the office." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想先问问小王。", "en": "I'd like to ask Wang first." },
+              "reply": { "text": "他上次也帮助过我。", "en": "He helped me last time too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "经理想知道我们为什么要换班。谁来说？", "en": "The manager wants to know why we're swapping. Who'll explain?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "你先说孩子的事吧。", "en": "Tell her about your son." },
+              "reply": { "text": "好，我也说说你能来的时间。", "en": "OK, I'll tell her when you can be here too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我们一起去找她吧。", "en": "Let's go see her together." },
+              "reply": { "text": "走吧，我把上班时间写好了。", "en": "Let's go. I've written down our hours." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "小王说可以帮忙，怎么谢谢他呢？", "en": "Wang says he can help. How shall we thank him?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "下次他忙的时候，我们也帮他。", "en": "We'll help him next time he's busy." },
+              "reply": { "text": "好，我把这件事记下来。", "en": "Good idea. I'll make a note of that." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "星期一请他吃午饭吧。", "en": "Let's treat him to lunch on Monday." },
+              "reply": { "text": "我知道他最喜欢哪家饭馆！", "en": "I know his favorite restaurant!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-shift-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "Can we switch shifts?",
+      "speaker": "Colleague",
+      "focus": [
+        "turno",
+        "viernes",
+        "tarde",
+        "trabajo",
+        "mañana"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Qué turno tienes el viernes? Me gustaría cambiarlo contigo.", "en": "Which shift do you have on Friday? I'd like to swap with you." },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Entro a las ocho de la mañana. ¿Te pasa algo?", "en": "I start at eight in the morning. Is something wrong?" },
+              "reply": { "text": "Tengo que llevar a mi hijo al hospital por la tarde.", "en": "I need to take my son to the hospital in the afternoon." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Entro a las dos de la tarde. ¿Y tú?", "en": "I start at two in the afternoon. And you?" },
+              "reply": { "text": "A las ocho, pero mi hijo tiene un examen por la mañana.", "en": "At eight, but my son has an exam in the morning." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Tienes libre la tarde?", "en": "Are you free in the afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, no tengo planes.", "en": "Yes, I have no plans." },
+              "reply": { "text": "¡Estupendo! Yo puedo venir por la mañana.", "en": "Great! I can come in the morning." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo estoy libre a partir de las cuatro.", "en": "I'm only free from four." },
+              "reply": { "text": "Entonces necesitamos a alguien de dos a cuatro.", "en": "Then we need someone from two to four." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Puedes venir por la mañana?", "en": "Can you come in the morning?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, puedo levantarme antes.", "en": "Yes, I can get up earlier." },
+              "reply": { "text": "Gracias. Yo llego a las dos de la tarde.", "en": "Thanks. I'll be there at two." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No puedo llegar hasta las diez.", "en": "I can't get there until ten." },
+              "reply": { "text": "Nos faltan dos horas por cubrir.", "en": "That leaves two hours to cover." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Hablamos ya con la encargada o preguntamos antes quién puede ayudar?", "en": "Shall we tell the manager now or ask who can help first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Hablamos primero con la encargada.", "en": "Let's talk to the manager first." },
+              "reply": { "text": "Bien, todavía está en la oficina.", "en": "Good, she's still in the office." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Prefiero preguntarle primero a Pablo.", "en": "I'd like to ask Pablo first." },
+              "reply": { "text": "Ya me ayudó la última vez.", "en": "He helped me last time too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "La encargada quiere saber por qué cambiamos de turno. ¿Quién se lo explica?", "en": "The manager wants to know why we're swapping. Who'll explain?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Cuéntale lo de tu hijo.", "en": "Tell her about your son." },
+              "reply": { "text": "Vale, también le digo a qué hora puedes venir.", "en": "OK, I'll tell her when you can be here too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos a verla juntos.", "en": "Let's go see her together." },
+              "reply": { "text": "Vamos. Ya he apuntado los horarios de trabajo.", "en": "Let's go. I've written down our hours." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Pablo dice que puede ayudar. ¿Cómo se lo agradecemos?", "en": "Pablo says he can help. How shall we thank him?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La próxima vez que esté ocupado, le ayudamos nosotros.", "en": "We'll help him next time he's busy." },
+              "reply": { "text": "Buena idea. Me lo apunto.", "en": "Good idea. I'll make a note of that." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos a invitarlo a comer el lunes.", "en": "Let's treat him to lunch on Monday." },
+              "reply": { "text": "¡Sé cuál es su restaurante favorito!", "en": "I know his favorite restaurant!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-meeting-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "The wrong meeting room",
+      "speaker": "Team leader",
+      "focus": [
+        "会议",
+        "办公室",
+        "经理",
+        "同事",
+        "解决"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "客人已经到了，可是我们订的会议室里还有人。你去看过了吗？", "en": "The client has arrived, but our meeting room is still occupied. Have you checked what's going on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看过了，上一个会议还没结束。", "en": "Yes, the previous meeting hasn't ended yet." },
+              "reply": { "text": "我们的同事还在门口等着呢。", "en": "Our colleagues are still waiting by the door." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我刚才看了邮件，可能是我们走错楼了。", "en": "I just read the email. We may have come to the wrong building." },
+              "reply": { "text": "这儿有两座楼，会议室的名字也一样。", "en": "Both buildings have rooms with the same name." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你觉得我们来得及等吗？", "en": "Do you think we have time to wait?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "他们还要五分钟，可以先带客人去喝茶。", "en": "They need five more minutes. We could offer the client some tea while we wait." },
+              "reply": { "text": "好，我们还有一点时间。", "en": "Good, we have a little time to spare." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "他们也不知道什么时候能结束，得找别的地方。", "en": "Even they don't know when they'll finish. Let's find somewhere else." },
+              "reply": { "text": "那就别让客人一直等了。", "en": "Right, let's not keep the client waiting." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "去另一座楼远吗？", "en": "Is the other building far away?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "穿过花园就到了，走过去只要三分钟。", "en": "It's just across the garden, a three-minute walk." },
+              "reply": { "text": "那我们有时间带客人过去。", "en": "Then we have time to take the client over there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "平时不远，可是今天花园的门关了，得走二十分钟。", "en": "Usually it isn't, but the garden is closed and today it takes twenty minutes." },
+              "reply": { "text": "那还是在这座楼里想想办法吧。", "en": "We'd better find a solution in this building." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "会议开始以前，怎么利用这几分钟？", "en": "How can we use these few minutes before we start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我先给客人介绍一下我们的同事。", "en": "I'll introduce the client to our colleagues first." },
+              "reply": { "text": "好，经理也正好过来了。", "en": "Good, the director's just coming over too." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想先请客人看看我们带来的东西。", "en": "I'd like to show the client what we brought." },
+              "reply": { "text": "好，你来介绍，我去拿电脑。", "en": "OK. You do the introduction and I'll get the computer." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "这座楼里还有什么地方能用？", "en": "What other space is available in this building?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "经理说可以用她的办公室。", "en": "The director's offered us her office." },
+              "reply": { "text": "好，里面正好有四把椅子。", "en": "Perfect, there are exactly four chairs in there." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "楼下的教室空着，我们可以用那里的大屏幕。", "en": "The classroom downstairs is free. We can use the big screen there." },
+              "reply": { "text": "我刚问过了，今天没有课。", "en": "I just checked. There are no classes today." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "客人问以后怎么避免这样的事。你有什么建议？", "en": "The client asks how we could prevent this from happening again. What do you suggest?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "开会前一天跟大家确认时间和地点。", "en": "Confirm the time and place with everyone the day before." },
+              "reply": { "text": "这个办法简单，我把它写进工作计划。", "en": "That's simple. I'll add it to the work plan." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "每次都多准备一个可以开会的地方。", "en": "Always have a second place where we can meet." },
+              "reply": { "text": "好，下次我会提前问问哪些办公室能用。", "en": "Good. Next time I'll check in advance which offices are available." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "开会的时间只剩二十分钟了，先讲哪一部分？", "en": "We only have twenty minutes left for the meeting. Where shall we start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "先回答客人最关心的三个问题。", "en": "Let's start with the three questions the client cares about most." },
+              "reply": { "text": "好，其他问题我们会后用邮件回答。", "en": "Good. We'll answer the others by email afterward." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "先让客人试一下我们的新产品。", "en": "Let's have the client try our new product first." },
+              "reply": { "text": "这样也好，一边试一边解决问题。", "en": "Sounds good. We can answer questions as we go." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-meeting-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "The wrong meeting room",
+      "speaker": "Team leader",
+      "focus": [
+        "reunión",
+        "sala",
+        "cliente",
+        "oficina",
+        "solución"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "El cliente ya ha llegado, pero nuestra sala de reuniones sigue ocupada. ¿Has podido mirar qué pasa?", "en": "The client has arrived, but our meeting room is still occupied. Have you checked what's going on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, la reunión anterior aún no ha terminado.", "en": "Yes, the previous meeting hasn't ended yet." },
+              "reply": { "text": "Nuestros compañeros siguen esperando en la puerta.", "en": "Our colleagues are still waiting by the door." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Acabo de leer el correo. Puede que nos hayamos equivocado de edificio.", "en": "I just read the email. We may have come to the wrong building." },
+              "reply": { "text": "Hay dos edificios con salas que se llaman igual.", "en": "Both buildings have rooms with the same name." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Crees que nos da tiempo a esperar?", "en": "Do you think we have time to wait?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Les quedan cinco minutos. Podemos ofrecerle un té al cliente mientras tanto.", "en": "They need five more minutes. We could offer the client some tea while we wait." },
+              "reply": { "text": "Bien, aún tenemos algo de margen.", "en": "Good, we have a little time to spare." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Ni ellos saben cuándo van a acabar. Busquemos otro sitio.", "en": "Even they don't know when they'll finish. Let's find somewhere else." },
+              "reply": { "text": "Sí, no conviene hacer esperar al cliente.", "en": "Right, let's not keep the client waiting." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Queda lejos el otro edificio?", "en": "Is the other building far away?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Solo hay que cruzar el jardín. Se tarda tres minutos a pie.", "en": "It's just across the garden, a three-minute walk." },
+              "reply": { "text": "Entonces podemos acompañar al cliente hasta allí.", "en": "Then we have time to take the client over there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Normalmente no, pero el jardín está cerrado y hoy se tarda veinte minutos.", "en": "Usually it isn't, but the garden is closed and today it takes twenty minutes." },
+              "reply": { "text": "Será mejor buscar una solución en este edificio.", "en": "We'd better find a solution in this building." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Cómo aprovechamos estos minutos antes de empezar?", "en": "How can we use these few minutes before we start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Primero le presentaré al cliente a nuestros compañeros.", "en": "I'll introduce the client to our colleagues first." },
+              "reply": { "text": "Muy bien, justo viene la directora.", "en": "Good, the director's just coming over too." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gustaría enseñarle al cliente lo que hemos traído.", "en": "I'd like to show the client what we brought." },
+              "reply": { "text": "De acuerdo. Haz la presentación y yo traeré el ordenador.", "en": "OK. You do the introduction and I'll get the computer." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "¿Qué otro espacio hay disponible en este edificio?", "en": "What other space is available in this building?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La directora nos ha ofrecido su oficina.", "en": "The director's offered us her office." },
+              "reply": { "text": "Perfecto, justo hay cuatro sillas.", "en": "Perfect, there are exactly four chairs in there." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "El aula de abajo está libre. Allí podemos usar la pantalla grande.", "en": "The classroom downstairs is free. We can use the big screen there." },
+              "reply": { "text": "Acabo de preguntar y hoy no hay clase.", "en": "I just checked. There are no classes today." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "El cliente pregunta cómo podríamos evitar que vuelva a pasar. ¿Qué sugieres?", "en": "The client asks how we could prevent this from happening again. What do you suggest?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Confirmar la hora y el lugar con todos el día anterior.", "en": "Confirm the time and place with everyone the day before." },
+              "reply": { "text": "Es sencillo. Lo incluiré en el plan de trabajo.", "en": "That's simple. I'll add it to the work plan." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Tener siempre un segundo sitio donde reunirnos.", "en": "Always have a second place where we can meet." },
+              "reply": { "text": "Bien, la próxima vez preguntaré con antelación qué oficinas están libres.", "en": "Good. Next time I'll check in advance which offices are available." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Solo nos quedan veinte minutos de reunión. ¿Por dónde empezamos?", "en": "We only have twenty minutes left for the meeting. Where shall we start?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Empecemos por las tres preguntas que más le interesan al cliente.", "en": "Let's start with the three questions the client cares about most." },
+              "reply": { "text": "Bien, contestaremos las demás por correo después de la reunión.", "en": "Good. We'll answer the others by email afterward." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Que el cliente pruebe primero nuestro nuevo producto.", "en": "Let's have the client try our new product first." },
+              "reply": { "text": "Me parece bien. Así resolvemos las dudas sobre la marcha.", "en": "Sounds good. We can answer questions as we go." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "packs": [
+    {
+      "id": "cafe",
+      "title": "At the café",
+      "icon": "☕",
+      "count": 6,
+      "bytes": 24561,
+      "sha256": "4a6111129c915b1a4c2afaf8bbb11e069a6ffedb39ac550894bf81e80a900d34"
+    },
+    {
+      "id": "city",
+      "title": "Around town",
+      "icon": "🚇",
+      "count": 6,
+      "bytes": 24963,
+      "sha256": "6d689a0ac3c9f230b65879268920076bd2df5254b031d16c9c9436be0b7cb018"
+    },
+    {
+      "id": "culture",
+      "title": "Arts and culture",
+      "icon": "🎭",
+      "count": 6,
+      "bytes": 35078,
+      "sha256": "7de5ead15bc29ca4cb2860b5fae18cf4050aa624a056b051d420858a1bc0b0e4"
+    },
+    {
+      "id": "family",
+      "title": "At home",
+      "icon": "🏠",
+      "count": 6,
+      "bytes": 31806,
+      "sha256": "450607ef2c1072e0217b09736d123d30527be3210632c6cc2f9d0fa27098cc8e"
+    },
+    {
+      "id": "friends",
+      "title": "With friends",
+      "icon": "🤝",
+      "count": 6,
+      "bytes": 31326,
+      "sha256": "a768045d6a7e979196db2858dec1ed26e7b167288800baebe958aeae2407e4f3"
+    },
+    {
+      "id": "hotel",
+      "title": "At the hotel",
+      "icon": "🏨",
+      "count": 6,
+      "bytes": 31779,
+      "sha256": "7f2ea71c4ae6cb326fc096f1d12830ed5a4498f3802e846a6bc5948e9beb62a5"
+    },
+    {
+      "id": "outdoors",
+      "title": "A day outdoors",
+      "icon": "🌳",
+      "count": 6,
+      "bytes": 33868,
+      "sha256": "b2af8946f81318a70ce6014992282fd5c05ff05211aec830f451223d42d00d34"
+    },
+    {
+      "id": "school",
+      "title": "At school",
+      "icon": "📚",
+      "count": 6,
+      "bytes": 34639,
+      "sha256": "f8693d808b36bdbb69a4a2f6fe4c1761fcbb930cdbfa41a92e08077959e703ac"
+    },
+    {
+      "id": "shopping",
+      "title": "At the shops",
+      "icon": "🛍️",
+      "count": 6,
+      "bytes": 30776,
+      "sha256": "4050df43e314e6831716e8b63131fce63ac87a0849d8548144576cb36b0eb627"
+    },
+    {
+      "id": "work",
+      "title": "At work",
+      "icon": "💼",
+      "count": 6,
+      "bytes": 34475,
+      "sha256": "1b1ec746032ec364a163b584a7e026bc21fcd93159f0f8681f1d0a34e4d40ba6"
+    }
+  ]
+}

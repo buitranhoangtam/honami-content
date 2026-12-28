@@ -1,0 +1,763 @@
+{
+  "id": "school",
+  "title": "At school",
+  "icon": "📚",
+  "stories": [
+    {
+      "id": "school-book-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Whose book is this?",
+      "speaker": "Classmate",
+      "focus": [
+        "书",
+        "老师",
+        "名字",
+        "汉语",
+        "学生"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "这本书是你的吗？", "en": "Is this book yours?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是我的，谢谢！", "en": "Yes, it's mine. Thanks!" },
+              "reply": { "text": "你看，书上有两个名字。", "en": "Look, there are two names in the book." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不是，我的书在家。", "en": "No, my book's at home." },
+              "reply": { "text": "书上有个学生的照片。", "en": "There's a photo of a student in the book." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "哪个是你的名字？", "en": "Which name is yours?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "上面这个是我的。", "en": "The one at the top is mine." },
+              "reply": { "text": "下面是老师的名字。", "en": "The one below is the teacher's name." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "下面这个。上面是我朋友的名字。", "en": "The bottom one. The one above it is my friend's." },
+              "reply": { "text": "你们一起看这本书啊！", "en": "Oh, you read this book together!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你认识照片里的学生吗？", "en": "Do you know the student in the photo?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "他叫小李。", "en": "His name's Li." },
+              "reply": { "text": "对，书上也有他的名字。", "en": "Yes, his name's in the book too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不认识，问问老师吧。", "en": "No. Let's ask the teacher." },
+              "reply": { "text": "老师在学校门口。", "en": "The teacher's at the school gate." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "看，书里还有一张纸。上面写的是什么？", "en": "Look, there's a piece of paper inside. What does it say?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是几个汉字。", "en": "It's a few Chinese characters." },
+              "reply": { "text": "我也在学汉语。", "en": "I'm learning Chinese too." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "是今天下午上课的时间。", "en": "It's the time of this afternoon's class." },
+              "reply": { "text": "我下午也来上课。", "en": "I have class this afternoon too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "你会读这几个字吗？", "en": "Can you read these words?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "会，是“我爱我家”。", "en": "Yes, it says “I love my family.”" },
+              "reply": { "text": "我也会读了！", "en": "Now I can read them too!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我会读第一个字。", "en": "I can read the first character." },
+              "reply": { "text": "一起去问老师吧。", "en": "Let's go ask the teacher together." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "下午我们坐哪儿？", "en": "Where shall we sit this afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "坐老师前面吧。", "en": "In front of the teacher." },
+              "reply": { "text": "好，我把书放在这张桌子上。", "en": "OK, I'll put the book on this desk." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想坐后面。", "en": "I'd like to sit at the back." },
+              "reply": { "text": "那我坐你旁边。", "en": "I'll sit next to you, then." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-book-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Whose book is this?",
+      "speaker": "Classmate",
+      "focus": [
+        "libro",
+        "nombre",
+        "profesor",
+        "mesa",
+        "estudiante"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Es tuyo este libro?", "en": "Is this book yours?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, es mío. ¡Gracias!", "en": "Yes, it's mine. Thanks!" },
+              "reply": { "text": "Mira, hay dos nombres en el libro.", "en": "Look, there are two names in the book." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, mi libro está en casa.", "en": "No, my book's at home." },
+              "reply": { "text": "Hay una foto de un estudiante en el libro.", "en": "There's a photo of a student in the book." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Cuál es tu nombre?", "en": "Which name is yours?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "El de arriba es el mío.", "en": "The one at the top is mine." },
+              "reply": { "text": "El de abajo es el nombre del profesor.", "en": "The one below is the teacher's name." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "El de abajo. El de arriba es el de mi amiga.", "en": "The bottom one. The one above it is my friend's." },
+              "reply": { "text": "¡Leéis el libro juntos!", "en": "Oh, you read this book together!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Conoces al estudiante de la foto?", "en": "Do you know the student in the photo?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Se llama Leo.", "en": "His name's Leo." },
+              "reply": { "text": "Sí, su nombre también está en el libro.", "en": "Yes, his name's in the book too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No. Vamos a preguntar al profesor.", "en": "No. Let's ask the teacher." },
+              "reply": { "text": "El profesor está en la puerta de la escuela.", "en": "The teacher's at the school gate." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Mira, hay un papel dentro. ¿Qué pone?", "en": "Look, there's a piece of paper inside. What does it say?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Son palabras en español.", "en": "It's a few words in Spanish." },
+              "reply": { "text": "Yo también estudio español.", "en": "I'm studying Spanish too." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Es la hora de la clase de esta tarde.", "en": "It's the time of this afternoon's class." },
+              "reply": { "text": "Yo también tengo clase esta tarde.", "en": "I have class this afternoon too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Sabes leer estas palabras?", "en": "Can you read these words?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, pone «Quiero a mi familia».", "en": "Yes, it says “I love my family.”" },
+              "reply": { "text": "¡Ahora yo también sé leerlas!", "en": "Now I can read them too!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sé leer la primera palabra.", "en": "I can read the first word." },
+              "reply": { "text": "Vamos a preguntarle al profesor.", "en": "Let's go ask the teacher together." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Dónde nos sentamos esta tarde?", "en": "Where shall we sit this afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Delante del profesor.", "en": "In front of the teacher." },
+              "reply": { "text": "Vale, dejo el libro en esta mesa.", "en": "OK, I'll put the book on this desk." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero sentarme atrás.", "en": "I'd like to sit at the back." },
+              "reply": { "text": "Entonces me siento a tu lado.", "en": "I'll sit next to you, then." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-exam-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "Five minutes to practice",
+      "speaker": "Study partner",
+      "focus": [
+        "考试",
+        "问题",
+        "回答",
+        "时间",
+        "意思"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "离考试还有五分钟，你最想练什么？", "en": "We have five minutes before the exam. What would you like to practice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想多听几个问题。", "en": "I'd like to hear a few more questions." },
+              "reply": { "text": "好，我问，你回答。", "en": "OK, I'll ask and you answer." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "有两个词我总是用错。", "en": "I keep mixing up two words." },
+              "reply": { "text": "你说说看。", "en": "Tell me which ones." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "第一个问题，你每天怎么来学校？", "en": "First question. How do you get to school every day?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我骑自行车来。", "en": "I come by bike." },
+              "reply": { "text": "回答得很好，我再问一个。", "en": "Very good. I'll ask you another one." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "请再说一次，慢一点儿。", "en": "Please repeat it a little more slowly." },
+              "reply": { "text": "没问题，听不懂就这样问。", "en": "Sure. That's how to ask if you don't understand something." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "哪两个词的意思你不太清楚？", "en": "Which two words are you unsure about?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "“早上”和“上午”有什么不一样？", "en": "What's the difference between “early morning” and “morning”?" },
+              "reply": { "text": "六点可以说早上，十点一般说上午。", "en": "For six we can say early morning. For ten we usually say morning." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我说“买”的时候，别人总听成“卖”。", "en": "When I say “buy,” people keep hearing “sell.”" },
+              "reply": { "text": "听听这两个字，我来买，你来卖。", "en": "Listen to the two words. I buy and you sell." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "时间不多了。你来当老师，好吗？", "en": "We're short on time. Want to play teacher?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好，我来问你一个问题。", "en": "Yes, I'll ask you a question." },
+              "reply": { "text": "好，我准备好回答了。", "en": "OK, I'm ready to answer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我还是想听听你的回答。", "en": "I'd rather hear your answer first." },
+              "reply": { "text": "好，你选一个题目吧。", "en": "All right. Choose a topic." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "老师，您想问我什么？", "en": "What would you like to ask me, teacher?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "你周末有时间吗？", "en": "Are you free this weekend?" },
+              "reply": { "text": "当然有！考试以后一起去玩吧。", "en": "Of course! Let's go out after the exam." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "你为什么学汉语？", "en": "Why are you learning Chinese?" },
+              "reply": { "text": "因为我想和你说话呀！", "en": "Because I want to talk to you!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你想听我说学校还是家里的事？", "en": "Shall I talk about school or home?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "说说你的教室吧。", "en": "Tell me about your classroom." },
+              "reply": { "text": "我们的教室很大。看，老师来了！", "en": "Our classroom's big. Look, here comes the teacher!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "说说你的家人吧。", "en": "Tell me about your family." },
+              "reply": { "text": "我有两个姐姐。她们以前也在这里上学。", "en": "I have two older sisters. They went to this school too." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-exam-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "Five minutes to practice",
+      "speaker": "Study partner",
+      "focus": [
+        "examen",
+        "pregunta",
+        "palabra",
+        "tiempo",
+        "respuesta"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Faltan cinco minutos para el examen. ¿Qué quieres practicar?", "en": "We have five minutes before the exam. What would you like to practice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero escuchar algunas preguntas más.", "en": "I'd like to hear a few more questions." },
+              "reply": { "text": "Vale, yo pregunto y tú contestas.", "en": "OK, I'll ask and you answer." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Siempre confundo dos palabras.", "en": "I keep mixing up two words." },
+              "reply": { "text": "A ver, dime cuáles.", "en": "Tell me which ones." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Primera pregunta. ¿Cómo vienes a la escuela cada día?", "en": "First question. How do you get to school every day?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Vengo en bicicleta.", "en": "I come by bike." },
+              "reply": { "text": "Muy bien. Te hago otra pregunta.", "en": "Very good. I'll ask you another one." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Repítelo más despacio, por favor.", "en": "Please repeat it a little more slowly." },
+              "reply": { "text": "Claro. Pídelo así si no entiendes algo.", "en": "Sure. That's how to ask if you don't understand something." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Qué dos palabras te dan problemas?", "en": "Which two words are you unsure about?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¿Qué diferencia hay entre «mañana» y «la mañana»?", "en": "What's the difference between “tomorrow” and “the morning”?" },
+              "reply": { "text": "«Mañana» puede ser el día siguiente. «La mañana» es una parte del día.", "en": "“Mañana” can mean the next day. “La mañana” is part of the day." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No sé qué palabra usar, «comprar» o «vender».", "en": "I don’t know which word to use, “buy” or “sell.”" },
+              "reply": { "text": "Tú quieres comprar un libro y la tienda te lo quiere vender.", "en": "You want to buy a book and the shop wants to sell it to you." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Queda poco tiempo. ¿Quieres hacer de profe?", "en": "We're short on time. Want to play teacher?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, te hago una pregunta.", "en": "Yes, I'll ask you a question." },
+              "reply": { "text": "Vale, ya puedo contestar.", "en": "OK, I'm ready to answer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Prefiero escuchar tu respuesta primero.", "en": "I'd rather hear your answer first." },
+              "reply": { "text": "Bien. Elige un tema.", "en": "All right. Choose a topic." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Qué quiere preguntarme, profe?", "en": "What would you like to ask me, teacher?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¿Tienes tiempo el fin de semana?", "en": "Are you free this weekend?" },
+              "reply": { "text": "¡Claro! Vamos a salir después del examen.", "en": "Of course! Let's go out after the exam." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Por qué estudias español?", "en": "Why are you studying Spanish?" },
+              "reply": { "text": "¡Porque quiero hablar contigo!", "en": "Because I want to talk to you!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Hablo de la escuela o de mi casa?", "en": "Shall I talk about school or home?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Háblame de tu clase.", "en": "Tell me about your classroom." },
+              "reply": { "text": "Nuestra clase es grande. ¡Mira, ya viene la profesora!", "en": "Our classroom's big. Look, here comes the teacher!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Háblame de tu familia.", "en": "Tell me about your family." },
+              "reply": { "text": "Tengo dos hermanas mayores. Ellas también estudiaron aquí.", "en": "I have two older sisters. They went to this school too." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-show-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "A storm on stage",
+      "speaker": "Drama teacher",
+      "focus": [
+        "表演",
+        "声音",
+        "练习",
+        "办法",
+        "参加"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "明天的表演需要下雨的声音，可是电脑坏了。你有什么办法？", "en": "We need the sound of rain for tomorrow's play, but the computer has broken down. Any ideas?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我们可以用教室里的东西试试。", "en": "We could try using things in the classroom." },
+              "reply": { "text": "好，桌子上有纸和几个空杯子。", "en": "Good. There's some paper and a few empty cups on the table." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "让同学们用手来做这个声音吧。", "en": "How about having the students make the sound with their hands?" },
+              "reply": { "text": "那得先练习一下，大家才能一起开始。", "en": "We'll have to rehearse so everyone can start together." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你想先试哪一样？", "en": "What would you like to try first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "把纸放在耳朵旁边，轻轻地动一动。", "en": "Move the paper gently beside your ear." },
+              "reply": { "text": "听起来像刚开始下的小雨。", "en": "It sounds like the first few drops of rain." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "在杯子里放点儿米，再用力摇。", "en": "Put some rice in a cup and shake it hard." },
+              "reply": { "text": "这个声音够大，最后一排也听得见。", "en": "That's loud enough to hear from the back row." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "我先请几个人来参加？", "en": "How many students should I ask to join in at first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "先来两个人，慢慢地用手指点桌子。", "en": "Two at first. Have them tap the desk gently with their fingers." },
+              "reply": { "text": "真像雨落在窗户上。", "en": "It sounds just like rain hitting a window." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "让全班一起拍手，越快越好。", "en": "Have the whole class clap as fast as possible." },
+              "reply": { "text": "这下像是突然下起大雨了！", "en": "Now it sounds like a sudden downpour!" },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "小雨的声音有点儿轻，怎么让后面的人也听见？", "en": "The light rain is a little quiet. How can we make sure people at the back hear it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "请几个人到最后一排去帮忙。", "en": "Let's have a few people help from the back row." },
+              "reply": { "text": "好，让雨从后面一直下到前面。", "en": "Great. The rain can move from the back toward the stage." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "让台上的同学先停下来，别说话。", "en": "The people on stage could pause for a moment." },
+              "reply": { "text": "这样一安静下来，就听清楚了。", "en": "It'll be much easier to hear in the silence." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "雨声太大，大家听不清台上的话了。怎么改？", "en": "The rain's drowning out the actors. What should we change?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "让大家慢一点儿，声音轻一点儿。", "en": "Let's have everyone slow down and make less noise." },
+              "reply": { "text": "好，就像雨慢慢变小了。", "en": "Good. It'll sound as if the rain's dying down." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "等大家说完最后一句话，再开始下大雨。", "en": "Let's start the heavy rain after the last line." },
+              "reply": { "text": "这个顺序更合适，故事也更清楚。", "en": "That order makes the story easier to follow." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "最后谁来告诉大家雨停了？", "en": "Who'll give the signal for the rain to stop at the end?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我来，我把伞一关，大家就停。", "en": "I will. When I close the umbrella, everyone stops." },
+              "reply": { "text": "好，这个动作在后面也看得见。", "en": "Good, even the people at the back can see that." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "让演小鸟的同学唱第一句。", "en": "Have the student playing the bird sing the first line." },
+              "reply": { "text": "雨一停就听到鸟叫，真自然。", "en": "Hearing the bird as the rain stops feels so natural." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你想到舞台下面听听效果吗？", "en": "Would you like to hear how it sounds from the audience?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "想，我坐到最后一排去。", "en": "Yes, I'll sit in the back row." },
+              "reply": { "text": "好，等你坐好我们再来一次。", "en": "We'll do it again as soon as you're seated." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想请别的班来听，先不告诉他们是什么声音。", "en": "I'd invite another class without telling them what the sound is." },
+              "reply": { "text": "好，如果他们说要带伞，我们就成功了！", "en": "Great! If they say they need umbrellas, we've done it!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-show-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "A storm on stage",
+      "speaker": "Drama teacher",
+      "focus": [
+        "teatro",
+        "lluvia",
+        "sonido",
+        "papel",
+        "público"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Para la obra de teatro de mañana necesitamos el sonido de la lluvia, pero el ordenador se ha estropeado. ¿Qué propones?", "en": "We need the sound of rain for tomorrow's play, but the computer has broken down. Any ideas?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Podríamos probar con lo que tenemos en clase.", "en": "We could try using things in the classroom." },
+              "reply": { "text": "Bien, en la mesa hay papel y unos vasos vacíos.", "en": "Good. There's some paper and a few empty cups on the table." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Y si los estudiantes imitan el sonido con las manos?", "en": "How about having the students make the sound with their hands?" },
+              "reply": { "text": "Habrá que ensayar para que todos empiecen a la vez.", "en": "We'll have to rehearse so everyone can start together." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Qué te gustaría probar primero?", "en": "What would you like to try first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Mueve el papel suavemente junto al oído.", "en": "Move the paper gently beside your ear." },
+              "reply": { "text": "Parece que están cayendo las primeras gotas.", "en": "It sounds like the first few drops of rain." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mete un poco de arroz en el vaso y agítalo con fuerza.", "en": "Put some rice in a cup and shake it hard." },
+              "reply": { "text": "Eso suena tan fuerte que se oye desde la última fila.", "en": "That's loud enough to hear from the back row." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿A cuántos estudiantes llamo para empezar?", "en": "How many students should I ask to join in at first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Primero dos. Que den golpecitos suaves en la mesa con los dedos.", "en": "Two at first. Have them tap the desk gently with their fingers." },
+              "reply": { "text": "Parece que la lluvia golpea la ventana.", "en": "It sounds just like rain hitting a window." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Que toda la clase dé palmadas lo más rápido posible.", "en": "Have the whole class clap as fast as possible." },
+              "reply": { "text": "¡Parece que ha empezado a llover de golpe!", "en": "Now it sounds like a sudden downpour!" },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "La lluvia suave apenas se oye. ¿Cómo hacemos para que se escuche al fondo?", "en": "The light rain is a little quiet. How can we make sure people at the back hear it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Que algunos ayuden desde la última fila.", "en": "Let's have a few people help from the back row." },
+              "reply": { "text": "Bien, la lluvia irá avanzando desde el fondo hasta el escenario.", "en": "Great. The rain can move from the back toward the stage." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Los que están en escena podrían hacer una pausa.", "en": "The people on stage could pause for a moment." },
+              "reply": { "text": "Con ese silencio se distinguirá mucho mejor.", "en": "It'll be much easier to hear in the silence." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "Con tanta lluvia no se entiende lo que dicen en escena. ¿Qué cambiamos?", "en": "The rain's drowning out the actors. What should we change?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Que todos lo hagan más despacio y con menos fuerza.", "en": "Let's have everyone slow down and make less noise." },
+              "reply": { "text": "Bien, así parecerá que va dejando de llover.", "en": "Good. It'll sound as if the rain's dying down." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Que la lluvia fuerte empiece después de la última frase.", "en": "Let's start the heavy rain after the last line." },
+              "reply": { "text": "Con ese orden se entiende mejor la historia.", "en": "That order makes the story easier to follow." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Al final, ¿quién dará la señal para que deje de llover?", "en": "Who'll give the signal for the rain to stop at the end?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Yo. En cuanto cierre el paraguas, que paren todos.", "en": "I will. When I close the umbrella, everyone stops." },
+              "reply": { "text": "Bien, ese gesto se ve incluso desde el fondo.", "en": "Good, even the people at the back can see that." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Cuando empiece a cantar quien hace de pájaro, que pare la lluvia.", "en": "Have the rain stop when the student playing the bird starts to sing." },
+              "reply": { "text": "Qué natural queda oír al pájaro justo cuando para la lluvia.", "en": "Hearing the bird as the rain stops feels so natural." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Te apetece escuchar cómo queda desde el público?", "en": "Would you like to hear how it sounds from the audience?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, voy a sentarme en la última fila.", "en": "Yes, I'll sit in the back row." },
+              "reply": { "text": "En cuanto te sientes, lo repetimos.", "en": "We'll do it again as soon as you're seated." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Invitaría a otra clase sin decirles qué sonido es.", "en": "I'd invite another class without telling them what the sound is." },
+              "reply": { "text": "¡Bien! Si dicen que necesitan paraguas, lo habremos conseguido.", "en": "Great! If they say they need umbrellas, we've done it!" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

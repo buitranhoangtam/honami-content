@@ -1,0 +1,628 @@
+{
+  "id": "city",
+  "title": "Around town",
+  "icon": "🚇",
+  "stories": [
+    {
+      "id": "city-station-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Where is the station?",
+      "speaker": "Local student",
+      "focus": [
+        "火车站",
+        "商店",
+        "看见",
+        "分钟",
+        "坐"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你好，你要去哪儿？", "en": "Hi, where are you going?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我去火车站。", "en": "I'm going to the train station." },
+              "reply": { "text": "火车站在河边。", "en": "The station's by the river." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我在找地铁站。", "en": "I'm looking for the subway station." },
+              "reply": { "text": "地铁站就在这条街上。", "en": "The subway's on this street." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你想走过去吗？", "en": "Do you want to walk there?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "想，远吗？", "en": "Yes, is it far?" },
+              "reply": { "text": "走十分钟就到。", "en": "It's a ten-minute walk." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想坐公共汽车。", "en": "I'd like to take the bus." },
+              "reply": { "text": "三路车去火车站。", "en": "Bus number three goes to the station." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你看见那个蓝色的门了吗？", "en": "Can you see that blue door?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看见了，在左边。", "en": "Yes, on the left." },
+              "reply": { "text": "对，那就是入口。", "en": "Yes, that's the entrance." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我只看见一家商店。", "en": "I can only see a shop." },
+              "reply": { "text": "门在商店右边。", "en": "The door's to the right of the shop." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你有地图吗？", "en": "Do you have a map?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我手机上有。", "en": "I have one on my phone." },
+              "reply": { "text": "我给你看看怎么走。", "en": "I'll show you the way." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有，你有吗？", "en": "No, do you have one?" },
+              "reply": { "text": "这张小地图给你。", "en": "Take this little map." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "你知道怎么走了吗？", "en": "Do you know the way now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "知道了，谢谢！", "en": "Yes, thanks!" },
+              "reply": { "text": "路上小心！", "en": "Have a good trip!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "能和我一起走吗？", "en": "Can you walk with me?" },
+              "reply": { "text": "好，我也去那边！", "en": "Sure, I'm going that way too!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-station-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Where is the station?",
+      "speaker": "Local student",
+      "focus": [
+        "metro",
+        "estación",
+        "derecha",
+        "izquierda"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Hola, ¿adónde vas?", "en": "Hi, where are you going?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Voy a la estación de tren.", "en": "I'm going to the train station." },
+              "reply": { "text": "La estación está junto al río.", "en": "The station's by the river." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Busco la estación de metro.", "en": "I'm looking for the subway station." },
+              "reply": { "text": "El metro está en esta calle.", "en": "The subway's on this street." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Quieres ir a pie?", "en": "Do you want to walk there?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¿está lejos?", "en": "Yes, is it far?" },
+              "reply": { "text": "Son diez minutos a pie.", "en": "It's a ten-minute walk." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Prefiero ir en autobús.", "en": "I'd prefer to take the bus." },
+              "reply": { "text": "El autobús número tres va a la estación.", "en": "Bus number three goes to the station." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Ves esa puerta azul?", "en": "Can you see that blue door?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, a la izquierda.", "en": "Yes, on the left." },
+              "reply": { "text": "Sí, esa es la entrada.", "en": "Yes, that's the entrance." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo veo una tienda.", "en": "I can only see a shop." },
+              "reply": { "text": "La puerta está a la derecha de la tienda.", "en": "The door's to the right of the shop." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Tienes un mapa?", "en": "Do you have a map?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Tengo uno en el móvil.", "en": "I have one on my phone." },
+              "reply": { "text": "Te enseño dónde estamos.", "en": "I'll show you where we are." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, ¿tienes uno?", "en": "No, do you have one?" },
+              "reply": { "text": "Toma este mapa pequeño.", "en": "Take this little map." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "¿Ya sabes cómo llegar?", "en": "Do you know the way now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¡gracias!", "en": "Yes, thanks!" },
+              "reply": { "text": "¡Buen viaje!", "en": "Have a good trip!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Puedes venir conmigo?", "en": "Can you come with me?" },
+              "reply": { "text": "Sí, ¡yo también voy para allá!", "en": "Sure, I'm going that way too!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-bus-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "One stop too far",
+      "speaker": "Bus driver",
+      "focus": [
+        "医院",
+        "朋友",
+        "走",
+        "时间",
+        "小时"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "我们到最后一站了。你要下车吗？", "en": "This is the last stop. Are you getting off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "啊，我坐过站了！", "en": "Oh, I missed my stop!" },
+              "reply": { "text": "别急，这辆车还会开回去。", "en": "Don't worry, this bus goes back." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我在等一个朋友。", "en": "I'm waiting for a friend." },
+              "reply": { "text": "这里有两个车站。", "en": "There are two stops here." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你本来要在哪儿下车？", "en": "Where did you mean to get off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "在医院门口。", "en": "In front of the hospital." },
+              "reply": { "text": "回去坐两站就到。", "en": "It's two stops back." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "在公园南门。", "en": "At the park's south gate." },
+              "reply": { "text": "从这儿走过去更快。", "en": "It's quicker to walk from here." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "他在路的哪一边？", "en": "Which side of the street is he on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "他在银行前面。", "en": "He's in front of the bank." },
+              "reply": { "text": "那你得过马路。", "en": "Then you need to cross the street." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "他在一棵大树下。", "en": "He's under a big tree." },
+              "reply": { "text": "我看见他了，就在车后面。", "en": "I see him, behind the bus." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你还有时间吗？", "en": "Do you still have time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "还有半个小时。", "en": "I have half an hour." },
+              "reply": { "text": "那就不用跑了。", "en": "Then there's no need to run." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我已经晚了。", "en": "I'm already late." },
+              "reply": { "text": "我告诉你一条近路。", "en": "I'll tell you a shortcut." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "等等！这个包是你的吗？", "en": "Wait! Is this your bag?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是我的，差点儿忘了！", "en": "Yes, I almost left it here!" },
+              "reply": { "text": "拿好，别忘了！", "en": "Here you go. Don't forget it!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "不是，是那位先生的。", "en": "No, it's that man's." },
+              "reply": { "text": "谢谢，我去还给他。", "en": "Thanks, I'll give it back to him." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-bus-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "One stop too far",
+      "speaker": "Bus driver",
+      "focus": [
+        "parada",
+        "vuelta",
+        "autobús",
+        "tiempo"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Es la última parada. ¿Bajas aquí?", "en": "This is the last stop. Are you getting off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Ay, me he pasado de parada!", "en": "Oh, I missed my stop!" },
+              "reply": { "text": "No te preocupes, este autobús vuelve.", "en": "Don't worry, this bus goes back." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Estoy esperando a un amigo.", "en": "I'm waiting for a friend." },
+              "reply": { "text": "Aquí hay dos paradas.", "en": "There are two stops here." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Dónde querías bajar?", "en": "Where did you mean to get off?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Delante del hospital.", "en": "In front of the hospital." },
+              "reply": { "text": "Son dos paradas de vuelta.", "en": "It's two stops back." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "En la puerta sur del parque.", "en": "At the park's south gate." },
+              "reply": { "text": "Es más rápido ir a pie desde aquí.", "en": "It's quicker to walk from here." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿En qué lado de la calle está?", "en": "Which side of the street is he on?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Está delante del banco.", "en": "He's in front of the bank." },
+              "reply": { "text": "Entonces tienes que cruzar la calle.", "en": "Then you need to cross the street." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Está debajo de un árbol grande.", "en": "He's under a big tree." },
+              "reply": { "text": "Ya lo veo, detrás del autobús.", "en": "I see him, behind the bus." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Todavía tienes tiempo?", "en": "Do you still have time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Me queda media hora.", "en": "I have half an hour." },
+              "reply": { "text": "Entonces no hace falta correr.", "en": "Then there's no need to run." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Ya llego tarde.", "en": "I'm already late." },
+              "reply": { "text": "Te explico un atajo.", "en": "I'll tell you a shortcut." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "¡Espera! ¿Es tuya esta bolsa?", "en": "Wait! Is this your bag?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Sí, casi me la dejo aquí!", "en": "Yes, I almost left it here!" },
+              "reply": { "text": "Toma, ¡que no se te olvide!", "en": "Here you go. Don't forget it!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, es de aquel señor.", "en": "No, it's that man's." },
+              "reply": { "text": "Gracias, voy a devolvérsela.", "en": "Thanks, I'll give it back to him." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-rain-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "A taxi in the rain",
+      "speaker": "Taxi driver",
+      "focus": [
+        "路",
+        "迟到",
+        "选择",
+        "伞",
+        "到"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "雨越下越大了，你急着去哪儿？", "en": "The rain's getting heavier. Where are you rushing to?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我得在六点前赶到剧院。", "en": "I need to reach the theater before six." },
+              "reply": { "text": "还有二十五分钟，应该来得及。", "en": "We have twenty-five minutes. I think we'll make it." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我去车站接人，怕迟到。", "en": "I'm picking someone up at the station and I'm afraid I'll be late." },
+              "reply": { "text": "雨天车站附近特别堵。", "en": "There's a lot of traffic near the station when it rains." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "剧院有两个门，票上写的是哪个门？", "en": "The theater has two entrances. Which one does your ticket say?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "写着东门，靠近桥的那个。", "en": "The east one, by the bridge." },
+              "reply": { "text": "那边有地方停车。", "en": "There's room to stop there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "票在朋友手里，我问问她。", "en": "My friend has the tickets. I'll ask her." },
+              "reply": { "text": "好，等她回消息再决定。", "en": "OK, we'll decide when she replies." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "对方的火车到站了吗？", "en": "Has their train arrived yet?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "刚到，他正在找出口。", "en": "It just arrived. He's looking for the exit." },
+              "reply": { "text": "请他先在里面等吧。", "en": "Ask him to wait inside for now." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "火车也晚了十分钟。", "en": "The train's ten minutes late too." },
+              "reply": { "text": "看来你们能同时到。", "en": "It looks like you'll arrive together." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "前面堵车，你想选择哪条路？", "en": "There's a traffic jam. Which route would you prefer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "虽然远一点，还是走大路吧。", "en": "Even if it's longer, I'd prefer the main road." },
+              "reply": { "text": "好，大路上走得快一些。", "en": "OK, traffic moves faster on the main road." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "能从桥下面过去吗？", "en": "Could we go under the bridge?" },
+              "reply": { "text": "那边积水了，我们从桥上走吧。", "en": "There's standing water down there. Let's go over the bridge." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "到了。要开到门口吗？", "en": "We've arrived. Should I pull up to the door?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "麻烦您了，我没带伞。", "en": "Yes, please. I didn't bring an umbrella." },
+              "reply": { "text": "正好赶上，连鞋都没湿！", "en": "Just in time, with dry shoes too!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "就在这儿停吧，雨停了。", "en": "Stop here, please. It's stopped raining." },
+              "reply": { "text": "看来今天的运气还不错！", "en": "Looks like we're lucky today!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-rain-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "A taxi in the rain",
+      "speaker": "Taxi driver",
+      "focus": [
+        "lluvia",
+        "tráfico",
+        "llegar",
+        "puente"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Cada vez llueve más. ¿Adónde vas con tanta prisa?", "en": "The rain's getting heavier. Where are you rushing to?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Tengo que llegar al teatro antes de las seis.", "en": "I need to reach the theater before six." },
+              "reply": { "text": "Quedan veinticinco minutos. Creo que llegaremos.", "en": "We have twenty-five minutes. I think we'll make it." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Voy a recoger a alguien a la estación y temo llegar tarde.", "en": "I'm picking someone up at the station and I'm afraid I'll be late." },
+              "reply": { "text": "Con la lluvia hay mucho tráfico cerca de la estación.", "en": "There's a lot of traffic near the station when it rains." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "El teatro tiene dos puertas. ¿Cuál pone en tu entrada?", "en": "The theater has two entrances. Which one does your ticket say?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La del este, junto al puente.", "en": "The east one, by the bridge." },
+              "reply": { "text": "Allí hay sitio para parar.", "en": "There's room to stop there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mi amiga tiene las entradas. Se lo pregunto.", "en": "My friend has the tickets. I'll ask her." },
+              "reply": { "text": "Bien, decidimos cuando conteste.", "en": "OK, we'll decide when she replies." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Ya ha llegado su tren?", "en": "Has their train arrived yet?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Acaba de llegar. Está buscando la salida.", "en": "It just arrived. He's looking for the exit." },
+              "reply": { "text": "Dile que espere dentro por ahora.", "en": "Ask him to wait inside for now." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "El tren también lleva diez minutos de retraso.", "en": "The train's ten minutes late too." },
+              "reply": { "text": "Parece que vais a llegar a la vez.", "en": "It looks like you'll arrive together." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Hay un atasco. ¿Qué ruta prefieres?", "en": "There's a traffic jam. Which route would you prefer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Aunque sea más larga, prefiero la avenida.", "en": "Even if it's longer, I'd prefer the main road." },
+              "reply": { "text": "Bien, por la avenida se avanza más rápido.", "en": "OK, traffic moves faster on the main road." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Podríamos pasar por debajo del puente?", "en": "Could we go under the bridge?" },
+              "reply": { "text": "Abajo hay agua acumulada. Mejor cruzamos por arriba.", "en": "There's standing water down there. Let's go over the bridge." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "Ya estamos. ¿Te acerco hasta la puerta?", "en": "We've arrived. Should I pull up to the door?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, por favor. No he traído paraguas.", "en": "Yes, please. I didn't bring an umbrella." },
+              "reply": { "text": "¡Justo a tiempo y con los zapatos secos!", "en": "Just in time, with dry shoes too!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Para aquí, por favor. Ya ha dejado de llover.", "en": "Stop here, please. It's stopped raining." },
+              "reply": { "text": "¡Parece que hoy tenemos suerte!", "en": "Looks like we're lucky today!" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

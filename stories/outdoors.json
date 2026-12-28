@@ -1,0 +1,763 @@
+{
+  "id": "outdoors",
+  "title": "A day outdoors",
+  "icon": "🌳",
+  "stories": [
+    {
+      "id": "outdoors-picnic-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Lunch under a tree",
+      "speaker": "Mei",
+      "focus": [
+        "今天",
+        "天气",
+        "水果",
+        "米饭",
+        "吃"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "今天天气真好！我们在哪儿吃饭？", "en": "What a lovely day! Where shall we eat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "在那棵大树下吃吧。", "en": "Under that big tree." },
+              "reply": { "text": "好，树下不热。", "en": "Good, it's cool under the tree." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我喜欢有太阳的地方。", "en": "I like a sunny spot." },
+              "reply": { "text": "那我们坐在这儿吧。", "en": "Let's sit here, then." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "树下有一只小狗。你看见了吗？", "en": "There's a little dog under the tree. Can you see it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看见了，真可爱！", "en": "Yes, how cute!" },
+              "reply": { "text": "它也在吃饭呢。", "en": "It's having lunch too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "那是我朋友的狗。", "en": "That's my friend's dog." },
+              "reply": { "text": "你朋友也来了啊！", "en": "Your friend is here too!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你热吗？", "en": "Are you hot?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有一点儿，我想喝水。", "en": "A little. I'd like some water." },
+              "reply": { "text": "给你，我有两瓶水。", "en": "Here you go. I have two bottles of water." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不热，今天很舒服。", "en": "No, it's really nice out today." },
+              "reply": { "text": "我也喜欢这样的天气。", "en": "I like days like this too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "看看我们的午饭！你想先吃什么？", "en": "Look at our lunch! What would you like to eat first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想吃米饭。", "en": "I'd like some rice." },
+              "reply": { "text": "好，米饭还是热的。", "en": "Great, the rice is still warm." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "先吃水果吧。", "en": "Let's have some fruit first." },
+              "reply": { "text": "好，水果在我的包里。", "en": "The fruit's in my bag." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "你想吃点儿什么菜？", "en": "What would you like with the rice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "给我一点儿鸡蛋吧。", "en": "Some egg, please." },
+              "reply": { "text": "好，给你一个鸡蛋。", "en": "Here, an egg for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想吃鱼。", "en": "I'd like some fish." },
+              "reply": { "text": "这是我爸爸做的鱼。", "en": "My dad made this fish." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "你要苹果还是西瓜？", "en": "Would you prefer an apple or some watermelon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "给我一个苹果吧。", "en": "An apple, please." },
+              "reply": { "text": "这个大的给你。", "en": "This big one's for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想和你一起吃西瓜。", "en": "I want to share the watermelon with you." },
+              "reply": { "text": "好，一人一半！", "en": "OK, half each!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoors-picnic-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Lunch under a tree",
+      "speaker": "Mei",
+      "focus": [
+        "comer",
+        "árbol",
+        "sol",
+        "agua",
+        "comida"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¡Qué buen día! ¿Dónde comemos?", "en": "What a lovely day! Where shall we eat?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Debajo de ese árbol grande.", "en": "Under that big tree." },
+              "reply": { "text": "Bien, debajo del árbol no hace calor.", "en": "Good, it's cool under the tree." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gusta comer al sol.", "en": "I like eating in the sun." },
+              "reply": { "text": "Entonces vamos a sentarnos aquí.", "en": "Let's sit here, then." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Hay un perro debajo del árbol. ¿Lo ves?", "en": "There's a little dog under the tree. Can you see it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¡qué bonito!", "en": "Yes, how cute!" },
+              "reply": { "text": "También está comiendo.", "en": "It's having lunch too." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Es el perro de mi amigo.", "en": "That's my friend's dog." },
+              "reply": { "text": "¡Tu amigo también está aquí!", "en": "Your friend is here too!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Tienes calor?", "en": "Are you hot?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un poco. Quiero agua.", "en": "A little. I'd like some water." },
+              "reply": { "text": "Toma, tengo dos botellas de agua.", "en": "Here you go. I have two bottles of water." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, hoy se está muy bien.", "en": "No, it's really nice out today." },
+              "reply": { "text": "A mí también me gustan los días así.", "en": "I like days like this too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¡Mira la comida! ¿Qué quieres comer primero?", "en": "Look at our lunch! What would you like to eat first?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero arroz.", "en": "I'd like some rice." },
+              "reply": { "text": "Bien, el arroz todavía está caliente.", "en": "Great, the rice is still warm." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Primero, un poco de fruta.", "en": "Let's have some fruit first." },
+              "reply": { "text": "La fruta está en mi bolsa.", "en": "The fruit's in my bag." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Qué quieres con el arroz?", "en": "What would you like with the rice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un poco de huevo, por favor.", "en": "Some egg, please." },
+              "reply": { "text": "Toma, un huevo para ti.", "en": "Here, an egg for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero pescado.", "en": "I'd like some fish." },
+              "reply": { "text": "Este pescado lo ha hecho mi padre.", "en": "My dad made this fish." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Prefieres manzana o sandía?", "en": "Would you prefer an apple or some watermelon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Una manzana, por favor.", "en": "An apple, please." },
+              "reply": { "text": "Esta grande es para ti.", "en": "This big one's for you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero compartir la sandía contigo.", "en": "I want to share the watermelon with you." },
+              "reply": { "text": "¡De acuerdo, la mitad para cada uno!", "en": "OK, half each!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoors-bike-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "A ride by the river",
+      "speaker": "Cycling buddy",
+      "focus": [
+        "自行车",
+        "运动",
+        "路",
+        "公共汽车",
+        "休息"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "今天想骑自行车去哪儿？", "en": "Where would you like to ride today?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想去河边看看。", "en": "I'd like to go down to the river." },
+              "reply": { "text": "好，河边有一条新路。", "en": "Great, there's a new path by the river." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我们骑到公园去运动吧。", "en": "Let's ride to the park to get some exercise." },
+              "reply": { "text": "好，公园就在河对面。", "en": "OK, the park is across the river." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "上次走的是老路，今天走哪条？", "en": "We took the old path last time. Which one shall we take today?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "试试新路吧。", "en": "Let's try the new one." },
+              "reply": { "text": "听说新路上有很多花。", "en": "I hear there are lots of flowers along it." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "还是走老路吧，我认识路。", "en": "Let's stick to the old path. I know the way." },
+              "reply": { "text": "那你在前面骑，我跟着你。", "en": "Then you ride ahead and I'll follow." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你想在公园里做什么？", "en": "What would you like to do in the park?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想跑步。", "en": "I'd like to run." },
+              "reply": { "text": "好，我带了运动鞋。", "en": "Good, I brought my running shoes." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "去看朋友打篮球吧。", "en": "Let's watch our friends play basketball." },
+              "reply": { "text": "那得快一点儿，他们九点就开始。", "en": "We'd better hurry. They start at nine." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "前面就是河了。你想在桥边休息一下吗？", "en": "There's the river ahead. Would you like a break by the bridge?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好，我有点儿累了。", "en": "Yes, I'm a bit tired." },
+              "reply": { "text": "先把自行车放在那边吧。", "en": "Let's leave the bikes over there first." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不用了，我们过桥吧。", "en": "No need. Let's cross the bridge." },
+              "reply": { "text": "好，过了桥就有两个路口。", "en": "OK, there are two intersections after the bridge." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "有个朋友想来找我们。他怎么来比较快？", "en": "A friend wants to meet us. What's the quickest way for him to get here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "坐公共汽车吧，车站就在桥边。", "en": "By bus. The stop's right by the bridge." },
+              "reply": { "text": "好，我告诉他在哪儿下车。", "en": "OK, I'll tell him where to get off." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "他家不远，让他也骑车来吧。", "en": "He lives nearby. He can cycle here too." },
+              "reply": { "text": "那我们三个人可以一起骑回家。", "en": "Then the three of us can ride home together." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "从哪个路口转？", "en": "Which intersection do we turn at?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "第一个路口向右。", "en": "Turn right at the first one." },
+              "reply": { "text": "看，公园的门就在河边！", "en": "Look, the park entrance is by the river!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "第二个路口向左，去买点儿水。", "en": "Left at the second one so we can buy some water." },
+              "reply": { "text": "我知道一家小店，水很便宜。", "en": "I know a little shop where water's cheap." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoors-bike-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "A ride by the river",
+      "speaker": "Cycling buddy",
+      "focus": [
+        "bicicleta",
+        "río",
+        "camino",
+        "autobús",
+        "descansar"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Adónde quieres ir hoy en bicicleta?", "en": "Where would you like to ride today?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero ir al río.", "en": "I'd like to go down to the river." },
+              "reply": { "text": "Bien, hay un camino nuevo al lado del río.", "en": "Great, there's a new path by the river." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos al parque a hacer deporte.", "en": "Let's ride to the park to get some exercise." },
+              "reply": { "text": "Vale, el parque está al otro lado del río.", "en": "OK, the park is across the river." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "La última vez fuimos por el camino viejo. ¿Por cuál vamos hoy?", "en": "We took the old path last time. Which one shall we take today?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Vamos a probar el nuevo.", "en": "Let's try the new one." },
+              "reply": { "text": "Dicen que hay muchas flores por allí.", "en": "I hear there are lots of flowers along it." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mejor por el viejo. Ya lo conozco.", "en": "Let's stick to the old path. I know the way." },
+              "reply": { "text": "Entonces ve delante, yo te sigo.", "en": "Then you ride ahead and I'll follow." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Qué quieres hacer en el parque?", "en": "What would you like to do in the park?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero correr.", "en": "I'd like to run." },
+              "reply": { "text": "Bien, he traído las zapatillas.", "en": "Good, I brought my running shoes." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos a ver a nuestros amigos jugar al baloncesto.", "en": "Let's watch our friends play basketball." },
+              "reply": { "text": "Tenemos que darnos prisa. Empiezan a las nueve.", "en": "We'd better hurry. They start at nine." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Ya se ve el río. ¿Quieres descansar un rato junto al puente?", "en": "There's the river ahead. Would you like a break by the bridge?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, necesito un descanso.", "en": "Yes, I need a break." },
+              "reply": { "text": "Vamos a dejar las bicicletas allí.", "en": "Let's leave the bikes over there first." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No hace falta. Vamos a cruzar el puente.", "en": "No need. Let's cross the bridge." },
+              "reply": { "text": "Vale, después del puente hay dos cruces.", "en": "OK, there are two intersections after the bridge." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Un amigo quiere venir a vernos. ¿Cómo puede llegar más rápido?", "en": "A friend wants to meet us. What's the quickest way for him to get here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "En autobús. La parada está junto al puente.", "en": "By bus. The stop's right by the bridge." },
+              "reply": { "text": "Bien, le digo dónde tiene que bajar.", "en": "OK, I'll tell him where to get off." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vive cerca. Puede venir en bicicleta también.", "en": "He lives nearby. He can cycle here too." },
+              "reply": { "text": "Así los tres podemos volver juntos en bici.", "en": "Then the three of us can ride home together." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿En qué cruce giramos?", "en": "Which intersection do we turn at?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "En el primero, a la derecha.", "en": "Turn right at the first one." },
+              "reply": { "text": "¡Mira, la entrada del parque está junto al río!", "en": "Look, the park entrance is by the river!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "En el segundo, a la izquierda, para comprar agua.", "en": "Left at the second one so we can buy some water." },
+              "reply": { "text": "Conozco una tienda donde el agua es muy barata.", "en": "I know a little shop where water's cheap." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoors-bird-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "A bird we can’t see",
+      "speaker": "Park guide",
+      "focus": [
+        "鸟",
+        "声音",
+        "发现",
+        "安静",
+        "照片"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "大家都说这儿有一只会学人说话的鸟。你刚才听见什么了？", "en": "People say there's a bird around here that copies human voices. What did you just hear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我听到有人说“你好”，可是没看见人。", "en": "I heard someone say “hello,” but I didn't see anyone." },
+              "reply": { "text": "我也听见了，声音好像是从树上传来的。", "en": "I heard it too. It seemed to come from a tree." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我听见了跟我手机一样的声音。", "en": "I heard a sound just like my phone." },
+              "reply": { "text": "有些鸟听得多了，连手机的声音都会学。", "en": "Some birds even imitate phones if they hear them often." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "声音是从哪棵树上传来的？", "en": "Which tree did the voice come from?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "就是河边那棵最高的树。", "en": "The tallest tree by the river." },
+              "reply": { "text": "我看见上面有个绿色的小东西。", "en": "I see something small and green up there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我没听清楚，旁边的孩子也在说话。", "en": "I'm not sure. The children nearby were talking too." },
+              "reply": { "text": "我们等大家走远一点再听。", "en": "Let's wait until they've moved a little farther away." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你的手机刚才响了吗？", "en": "Did your phone just ring?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "没有，我的手机一直关着。看，那棵树上有东西在动。", "en": "No, it's been off the whole time. Look, something's moving in that tree." },
+              "reply": { "text": "我也看见了，有点儿像一片绿叶子。", "en": "I see it too. It looks a bit like a green leaf." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我没注意，先把手机关了吧。", "en": "I didn't notice. I'd better turn it off." },
+              "reply": { "text": "好，安静下来就容易听清楚了。", "en": "Good. It'll be easier to make out the sound in the quiet." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你发现它的头在动了吗？", "en": "Have you noticed how it moves its head?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看见了！我想照张照片，回去慢慢看。", "en": "Yes! I'd like to take a photo to study at home." },
+              "reply": { "text": "站在这里就能照，别走得太近。", "en": "You can get a good shot from here. There's no need to move closer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "看见了，咱们先别动，听听它还会说什么。", "en": "Yes. Let's stay still and listen for what else it can say." },
+              "reply": { "text": "好，我也想知道它还会什么。", "en": "All right. I'm curious too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "又响了！这次你知道声音是从哪儿来的了吗？", "en": "There it is again! Can you tell where it's coming from now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看，树上有只绿鸟！我拍到它了。", "en": "Look, there's a green bird in the tree! I got a photo of it." },
+              "reply": { "text": "我还以为那是一片叶子呢。", "en": "And I thought that was a leaf." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "听起来就在我们头上，先别说话。", "en": "It sounds like it's right above us. Let's keep quiet." },
+              "reply": { "text": "好，我把录音打开。", "en": "OK, I'll start recording." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "照片里除了这只鸟，还有什么？", "en": "What else can you see in the photo besides the bird?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "它旁边还有一只更小的鸟！", "en": "There's an even smaller bird next to it!" },
+              "reply": { "text": "怪不得我刚才听到了两个不同的声音。", "en": "No wonder I heard two different voices." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "有一块牌子，上面写着“欢迎”。", "en": "There's a sign that says “Welcome.”" },
+              "reply": { "text": "每天有人在这儿说“欢迎”，也许它明天就学会了。", "en": "People say “welcome” here every day. Maybe it'll know that word by tomorrow." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "它又说了一句。你听懂了吗？", "en": "It said something else. Did you understand it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好像在说“明天见”。", "en": "I think it said “see you tomorrow.”" },
+              "reply": { "text": "那我们明天还得来一趟！", "en": "Then we'll have to come back tomorrow!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "它叫的是你的名字吧？", "en": "Didn't it say your name?" },
+              "reply": { "text": "真的！每天早上同事们都在这儿叫我。", "en": "You're right! My coworkers call out to me from here every morning." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoors-bird-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "A bird we can’t see",
+      "speaker": "Park guide",
+      "focus": [
+        "pájaro",
+        "sonido",
+        "árbol",
+        "silencio",
+        "foto"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Dicen que por aquí hay un pájaro que imita la voz humana. ¿Qué acabas de oír?", "en": "People say there's a bird around here that copies human voices. What did you just hear?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "He oído a alguien decir «hola», pero no he visto a nadie.", "en": "I heard someone say “hello,” but I didn't see anyone." },
+              "reply": { "text": "Yo también lo he oído. Parecía venir de un árbol.", "en": "I heard it too. It seemed to come from a tree." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "He oído un sonido igual al de mi móvil.", "en": "I heard a sound just like my phone." },
+              "reply": { "text": "Algunos pájaros hasta imitan los móviles cuando los oyen a menudo.", "en": "Some birds even imitate phones if they hear them often." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿De qué árbol venía la voz?", "en": "Which tree did the voice come from?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Del árbol más alto, junto al río.", "en": "The tallest tree by the river." },
+              "reply": { "text": "Veo algo pequeño y verde ahí arriba.", "en": "I see something small and green up there." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No lo sé. Los niños de al lado también estaban hablando.", "en": "I'm not sure. The children nearby were talking too." },
+              "reply": { "text": "Vamos a esperar a que se alejen un poco.", "en": "Let's wait until they've moved a little farther away." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Ha sonado tu móvil hace un momento?", "en": "Did your phone just ring?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "No, lo tengo apagado. Mira, algo se mueve en ese árbol.", "en": "No, it's been off the whole time. Look, something's moving in that tree." },
+              "reply": { "text": "Yo también lo veo. Parece una hoja verde.", "en": "I see it too. It looks a bit like a green leaf." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No me he fijado. Mejor lo apago.", "en": "I didn't notice. I'd better turn it off." },
+              "reply": { "text": "Bien, en silencio será más fácil distinguir el sonido.", "en": "Good. It'll be easier to make out the sound in the quiet." },
+              "next": "other"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Te has fijado en cómo mueve la cabeza?", "en": "Have you noticed how it moves its head?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Sí! Voy a hacer una foto para verla con calma en casa.", "en": "Yes! I'd like to take a photo to study at home." },
+              "reply": { "text": "Desde aquí sale bien. No hace falta acercarse más.", "en": "You can get a good shot from here. There's no need to move closer." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sí. Vamos a quedarnos quietos para oír qué más dice.", "en": "Yes. Let's stay still and listen for what else it can say." },
+              "reply": { "text": "De acuerdo, también tengo curiosidad.", "en": "All right. I'm curious too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "line": { "text": "¡Otra vez! ¿Sabes ya de dónde viene el sonido?", "en": "There it is again! Can you tell where it's coming from now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Mira, hay un pájaro verde en el árbol! Le he hecho una foto.", "en": "Look, there's a green bird in the tree! I got a photo of it." },
+              "reply": { "text": "Y yo que pensaba que era una hoja.", "en": "And I thought that was a leaf." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Parece que está encima de nosotros. No digamos nada.", "en": "It sounds like it's right above us. Let's keep quiet." },
+              "reply": { "text": "Bien, voy a grabar el sonido.", "en": "OK, I'll start recording." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "Además del pájaro, ¿qué se ve en la foto?", "en": "What else can you see in the photo besides the bird?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Hay otro pájaro más pequeño a su lado!", "en": "There's an even smaller bird next to it!" },
+              "reply": { "text": "Con razón oía dos voces distintas.", "en": "No wonder I heard two different voices." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Hay un cartel que dice «Bienvenidos».", "en": "There's a sign that says “Welcome.”" },
+              "reply": { "text": "Aquí dicen «bienvenidos» todos los días. Quizá mañana ya sepa decirlo.", "en": "People say “welcome” here every day. Maybe it'll know that word by tomorrow." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Ha dicho algo más. ¿Lo has entendido?", "en": "It said something else. Did you understand it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Creo que ha dicho «hasta mañana».", "en": "I think it said “see you tomorrow.”" },
+              "reply": { "text": "¡Entonces tendremos que volver mañana!", "en": "Then we'll have to come back tomorrow!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿No ha dicho tu nombre?", "en": "Didn't it say your name?" },
+              "reply": { "text": "¡Es verdad! Mis compañeros me llaman desde aquí todas las mañanas.", "en": "You're right! My coworkers call out to me from here every morning." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "id": "cafe",
+  "title": "At the café",
+  "icon": "☕",
+  "stories": [
+    {
+      "id": "cafe-tea-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Drinks for two",
+      "speaker": "Barista",
+      "focus": [
+        "茶",
+        "喝",
+        "水",
+        "少",
+        "朋友"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你好！喝点什么？", "en": "Hi! What would you like to drink?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我要一杯茶。", "en": "A tea, please." },
+              "reply": { "text": "好的，我们有红茶。", "en": "We have black tea." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想喝水。", "en": "I'd like some water." },
+              "reply": { "text": "好的，有热水和冰水。", "en": "Sure, there's hot water and ice water." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "茶里要加牛奶吗？", "en": "Would you like milk in your tea?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "要一点儿。", "en": "Yes, a little." },
+              "reply": { "text": "好，给你加一点儿。", "en": "OK, I'll add a little." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "不用，谢谢。", "en": "No, thanks." },
+              "reply": { "text": "好，一杯清茶。", "en": "Just tea, then." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你想喝热水还是冰水？", "en": "Would you like hot water or water with ice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "热水，谢谢。", "en": "Hot water, thanks." },
+              "reply": { "text": "小心，很热。", "en": "Careful, it's very hot." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我要冰水。", "en": "With ice, please." },
+              "reply": { "text": "我给你加两块冰。", "en": "I'll add two ice cubes." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你朋友也要一杯吗？", "en": "Would your friend like something too?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "他要一杯咖啡。", "en": "A coffee for him." },
+              "reply": { "text": "好，一杯咖啡。", "en": "All right, one coffee." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "他想喝奶茶。", "en": "He'd like milk tea." },
+              "reply": { "text": "我来做奶茶。", "en": "I'll make the milk tea." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "他要多少糖？", "en": "How much sugar does he want?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "少放一点糖。", "en": "Just a little sugar, please." },
+              "reply": { "text": "好的。两杯都好了！", "en": "OK. Both drinks are ready!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "他不加糖。", "en": "He takes it without sugar." },
+              "reply": { "text": "好，没加糖。给你们！", "en": "OK, no sugar. Here you go!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-tea-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Drinks for two",
+      "speaker": "Barista",
+      "focus": [
+        "té",
+        "agua",
+        "azúcar",
+        "leche"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¡Hola! ¿Qué quieres tomar?", "en": "Hi! What would you like to drink?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un té, por favor.", "en": "A tea, please." },
+              "reply": { "text": "Tenemos té negro.", "en": "We have black tea." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero agua.", "en": "I'd like some water." },
+              "reply": { "text": "Claro, hay agua caliente y agua con hielo.", "en": "Sure, there's hot water and ice water." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Quieres leche en el té?", "en": "Would you like milk in your tea?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, un poco.", "en": "Yes, a little." },
+              "reply": { "text": "Vale, te pongo un poco.", "en": "OK, I'll add a little." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, gracias.", "en": "No, thanks." },
+              "reply": { "text": "Entonces, té solo.", "en": "Just tea, then." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Agua caliente o con hielo?", "en": "Would you like hot water or water with ice?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Agua caliente, gracias.", "en": "Hot water, thanks." },
+              "reply": { "text": "Cuidado, está muy caliente.", "en": "Careful, it's very hot." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Con hielo, por favor.", "en": "With ice, please." },
+              "reply": { "text": "Te pongo dos cubitos.", "en": "I'll add two ice cubes." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Tu amigo también quiere algo?", "en": "Would your friend like something too?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un café para él.", "en": "A coffee for him." },
+              "reply": { "text": "Bien, un café.", "en": "All right, one coffee." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiere té con leche.", "en": "He'd like milk tea." },
+              "reply": { "text": "Preparo el té con leche.", "en": "I'll make the milk tea." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "¿Cuánto azúcar quiere?", "en": "How much sugar does he want?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Poco azúcar, por favor.", "en": "Just a little sugar, please." },
+              "reply": { "text": "Vale. ¡Ya están las dos bebidas!", "en": "OK. Both drinks are ready!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "No toma azúcar.", "en": "He takes it without sugar." },
+              "reply": { "text": "Bien, sin azúcar. ¡Aquí tenéis!", "en": "OK, no sugar. Here you go!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-cake-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "The last slice",
+      "speaker": "Baker",
+      "focus": [
+        "朋友",
+        "生日",
+        "写",
+        "快乐",
+        "苹果"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "只剩一块蛋糕了。你要吗？", "en": "There's just one slice of cake left. Want it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "要，今天是我朋友的生日。", "en": "Yes, it's my friend's birthday." },
+              "reply": { "text": "那我们得把它打扮一下。", "en": "Then let's dress it up." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想给朋友买一个完整的蛋糕。", "en": "I'm looking for a whole cake for a friend." },
+              "reply": { "text": "我可以现做一个小的。", "en": "I can make a small one for you now." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "上面放什么水果？", "en": "What fruit should we put on top?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "放草莓吧。", "en": "Let's add strawberries." },
+              "reply": { "text": "红色的真好看。", "en": "The red looks lovely." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "她只喜欢苹果。", "en": "She only likes apples." },
+              "reply": { "text": "我把苹果切成星星的样子。", "en": "I'll cut the apple into a star shape." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你能等二十分钟吗？", "en": "Can you wait twenty minutes?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "可以，我在这儿等。", "en": "Yes, I'll wait here." },
+              "reply": { "text": "先坐下喝点水吧。", "en": "Have a seat and some water." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我得马上走。", "en": "I have to leave right now." },
+              "reply": { "text": "那我先把最后一块装起来。", "en": "Then I'll wrap up that last slice." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "要在卡片上写什么？", "en": "What would you like to write on the card?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "写“生日快乐”！", "en": "Write “Happy birthday”!" },
+              "reply": { "text": "我再画一个笑脸。", "en": "I'll draw a smiley face too." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "只写她的名字。", "en": "Just her name." },
+              "reply": { "text": "好，名字写在中间。", "en": "OK, her name goes in the middle." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "需要几根蜡烛？", "en": "How many candles do you need?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "一根就够了。", "en": "One is enough." },
+              "reply": { "text": "给你一根会唱歌的！", "en": "Here's one that sings!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "不用了，请给我一把小勺。", "en": "None, thanks. Could I have a little spoon?" },
+              "reply": { "text": "给你两把，你也尝尝！", "en": "Have two. Try some yourself!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-cake-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "The last slice",
+      "speaker": "Baker",
+      "focus": [
+        "tarta",
+        "cumpleaños",
+        "escribir",
+        "nombre"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Solo queda un trozo de tarta. ¿Lo quieres?", "en": "There's just one slice of cake left. Want it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, hoy es el cumpleaños de mi amiga.", "en": "Yes, it's my friend's birthday." },
+              "reply": { "text": "Pues vamos a decorarlo.", "en": "Then let's dress it up." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Busco una tarta entera para una amiga.", "en": "I'm looking for a whole cake for a friend." },
+              "reply": { "text": "Puedo hacerte una pequeña ahora.", "en": "I can make a small one for you now." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Qué fruta le ponemos encima?", "en": "What fruit should we put on top?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Ponle fresas.", "en": "Let's add strawberries." },
+              "reply": { "text": "El rojo queda muy bien.", "en": "The red looks lovely." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo le gustan las manzanas.", "en": "She only likes apples." },
+              "reply": { "text": "Corto la manzana en forma de estrella.", "en": "I'll cut the apple into a star shape." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Puedes esperar veinte minutos?", "en": "Can you wait twenty minutes?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, espero aquí.", "en": "Yes, I'll wait here." },
+              "reply": { "text": "Siéntate y toma un poco de agua.", "en": "Have a seat and some water." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Tengo que irme ya.", "en": "I have to leave right now." },
+              "reply": { "text": "Entonces te envuelvo el último trozo.", "en": "Then I'll wrap up that last slice." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Qué quieres escribir en la tarjeta?", "en": "What would you like to write on the card?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Escribe «Feliz cumpleaños»!", "en": "Write “Happy birthday”!" },
+              "reply": { "text": "Voy a dibujar también una sonrisa.", "en": "I'll draw a smiley face too." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo su nombre.", "en": "Just her name." },
+              "reply": { "text": "Vale, el nombre va en el centro.", "en": "OK, her name goes in the middle." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "¿Cuántas velas necesitas?", "en": "How many candles do you need?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Con una basta.", "en": "One is enough." },
+              "reply": { "text": "¡Te doy una que canta!", "en": "Here's one that sings!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Ninguna. ¿Me das una cucharita?", "en": "None, thanks. Could I have a little spoon?" },
+              "reply": { "text": "Te doy dos. ¡Prueba tú también!", "en": "Have two. Try some yourself!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-mixup-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "Two identical cups",
+      "speaker": "Café manager",
+      "focus": [
+        "拿",
+        "错",
+        "发现",
+        "办法",
+        "换"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "这两杯看起来一样，你是不是拿错了？", "en": "These two cups look alike. Could you have taken the wrong one?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我还没喝，能帮我看看吗？", "en": "I haven't had any yet. Could you check?" },
+              "reply": { "text": "当然，我先看一下杯底。", "en": "Sure, I'll check the bottom of the cup." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我喝了一口才发现味道不对。", "en": "I only realized it tasted wrong when I took a sip." },
+              "reply": { "text": "别担心，我重新做一杯。", "en": "Don't worry, I'll make another one." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "杯底写着十二号。你的号码是多少？", "en": "It says twelve here. What's your order number?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我也是十二号。", "en": "Mine's twelve too." },
+              "reply": { "text": "那可能是我们贴错了标签。", "en": "We may have put on the wrong label." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我是二十一号，正好反过来。", "en": "Twenty-one, the other way around." },
+              "reply": { "text": "找到原因了！我去拿你的。", "en": "Mystery solved! I'll get yours." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你原来点的是哪一种？", "en": "What did you order originally?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "不加糖的热咖啡。", "en": "Hot coffee without sugar." },
+              "reply": { "text": "明白，这次用黑杯子。", "en": "Got it, I'll use a black cup this time." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我点的是冰巧克力。", "en": "I ordered an iced chocolate." },
+              "reply": { "text": "难怪你觉得味道奇怪。", "en": "No wonder the taste surprised you." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "你觉得有什么办法能分清杯子？", "en": "How could we tell the cups apart more easily?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "可以把名字写大一点。", "en": "You could write the name in larger letters." },
+              "reply": { "text": "好主意，我去拿粗一点的笔。", "en": "Good idea, I'll get a thicker marker." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "要不要换成不同颜色的杯盖？", "en": "How about using different colored lids?" },
+              "reply": { "text": "下次试试看。", "en": "We'll try that next time." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "这次对了吗？", "en": "Is it right this time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "对了，谢谢你帮忙。", "en": "Yes, thanks for sorting it out." },
+              "reply": { "text": "太好了，今天这杯我请客。", "en": "Great, this one's on the house." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "对了，能给我一张纸巾吗？", "en": "Yes. Could I have a napkin?" },
+              "reply": { "text": "给你，我在上面也写了你的名字！", "en": "Here you go. I put your name on it too!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafe-mixup-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "Two identical cups",
+      "speaker": "Café manager",
+      "focus": [
+        "vaso",
+        "pedido",
+        "nombre",
+        "tapas"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Estos dos vasos parecen iguales. ¿Te habrás equivocado?", "en": "These two cups look alike. Could you have taken the wrong one?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Aún no he bebido. ¿Podrías comprobarlo?", "en": "I haven't had any yet. Could you check?" },
+              "reply": { "text": "Claro, voy a mirar la base del vaso.", "en": "Sure, I'll check the bottom of the cup." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo me di cuenta al probarlo. Sabe raro.", "en": "I only noticed when I tasted it. It tastes odd." },
+              "reply": { "text": "No te preocupes, te preparo otro.", "en": "Don't worry, I'll make another one." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "Aquí pone doce. ¿Cuál es tu número de pedido?", "en": "It says twelve here. What's your order number?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "El mío también es el doce.", "en": "Mine's twelve too." },
+              "reply": { "text": "Puede que hayamos puesto mal la etiqueta.", "en": "We may have put on the wrong label." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "El veintiuno, justo al revés.", "en": "Twenty-one, the other way around." },
+              "reply": { "text": "¡Misterio resuelto! Voy a por el tuyo.", "en": "Mystery solved! I'll get yours." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Qué habías pedido exactamente?", "en": "What did you order originally?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Café caliente sin azúcar.", "en": "Hot coffee without sugar." },
+              "reply": { "text": "Entendido, esta vez usaré un vaso negro.", "en": "Got it, I'll use a black cup this time." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Pedí un chocolate con hielo.", "en": "I ordered an iced chocolate." },
+              "reply": { "text": "Con razón te sorprendió el sabor.", "en": "No wonder the taste surprised you." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Cómo podríamos distinguir mejor los vasos?", "en": "How could we tell the cups apart more easily?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Se podría escribir el nombre más grande.", "en": "You could write the name in larger letters." },
+              "reply": { "text": "Buena idea, buscaré un rotulador más grueso.", "en": "Good idea, I'll get a thicker marker." },
+              "next": "finish"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Y si usamos tapas de distintos colores?", "en": "How about using different colored lids?" },
+              "reply": { "text": "Lo probaremos la próxima vez.", "en": "We'll try that next time." },
+              "next": "finish"
+            }
+          ]
+        },
+        {
+          "id": "finish",
+          "line": { "text": "¿Está bien esta vez?", "en": "Is it right this time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, gracias por solucionarlo.", "en": "Yes, thanks for sorting it out." },
+              "reply": { "text": "Me alegro. Hoy invita la casa.", "en": "Great, this one's on the house." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sí. ¿Me darías una servilleta?", "en": "Yes. Could I have a napkin?" },
+              "reply": { "text": "Aquí tienes. ¡También le he puesto tu nombre!", "en": "Here you go. I put your name on it too!" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

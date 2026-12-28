@@ -1,0 +1,727 @@
+{
+  "id": "friends",
+  "title": "With friends",
+  "icon": "🤝",
+  "stories": [
+    {
+      "id": "friends-seat-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "A seat for a new friend",
+      "speaker": "Lin",
+      "focus": [
+        "朋友",
+        "同学",
+        "坐",
+        "名字",
+        "认识"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "你好！这儿有人坐吗？", "en": "Hi! Is anyone sitting here?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "没有，请坐。", "en": "No, have a seat." },
+              "reply": { "text": "谢谢你！我叫小林。", "en": "Thanks! My name's Lin." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我朋友坐这儿。", "en": "My friend sits here." },
+              "reply": { "text": "那我坐你前面吧。", "en": "Then I'll sit in front of you." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你叫什么名字？", "en": "What's your name?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我叫安安。", "en": "My name's An'an." },
+              "reply": { "text": "安安，很高兴认识你！", "en": "Nice to meet you, An'an!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "你看，我的名字在书上。", "en": "Look, my name's on the book." },
+              "reply": { "text": "你的字真漂亮！", "en": "Your handwriting is lovely!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你朋友也是我们班的同学吗？", "en": "Is your friend in our class too?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是，他叫大卫。", "en": "Yes, his name's David." },
+              "reply": { "text": "我认识他！", "en": "I know him!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "他在别的班学汉语。", "en": "He studies Chinese in another class." },
+              "reply": { "text": "我也在学汉语呢！", "en": "I'm learning Chinese too!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "中午一起吃饭，好吗？", "en": "Would you like to have lunch together?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好，去学校的饭馆吧。", "en": "Yes, let's go to the school cafeteria." },
+              "reply": { "text": "好啊，我喜欢那儿的菜。", "en": "Sure! I like the food there." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "今天中午我回家。", "en": "I'm going home for lunch today." },
+              "reply": { "text": "那下午见吧。", "en": "Let's meet this afternoon, then." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "我们几点去吃饭？", "en": "What time shall we go for lunch?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "十二点去。", "en": "At twelve." },
+              "reply": { "text": "好，十二点我来找你。", "en": "OK, I'll come get you at twelve." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "现在去，怎么样？", "en": "How about now?" },
+              "reply": { "text": "好，我也想吃饭了！", "en": "Sure, I'm hungry too!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "下午我们做什么？", "en": "What shall we do this afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "来我家看电视吧。", "en": "Come to my place to watch TV." },
+              "reply": { "text": "好，我带点儿水果。", "en": "OK, I'll bring some fruit." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "一起去学校看书吧。", "en": "Let's read together at school." },
+              "reply": { "text": "好，在学校门口见！", "en": "OK, see you at the school gate!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends-seat-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "A seat for a new friend",
+      "speaker": "Lin",
+      "focus": [
+        "amigo",
+        "clase",
+        "silla",
+        "nombre",
+        "aquí"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¡Hola! ¿Está libre esta silla?", "en": "Hi! Is this chair free?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, siéntate.", "en": "Yes, have a seat." },
+              "reply": { "text": "¡Gracias! Me llamo Lin.", "en": "Thanks! My name's Lin." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Aquí se sienta mi amigo.", "en": "My friend sits here." },
+              "reply": { "text": "Entonces me siento delante de ti.", "en": "Then I'll sit in front of you." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Cómo te llamas?", "en": "What's your name?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Me llamo Ana.", "en": "My name's Ana." },
+              "reply": { "text": "¡Encantada, Ana!", "en": "Nice to meet you, Ana!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Mira, mi nombre está en el libro.", "en": "Look, my name's on the book." },
+              "reply": { "text": "¡Qué letra tan bonita tienes!", "en": "Your handwriting is lovely!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Tu amigo también está en nuestra clase?", "en": "Is your friend in our class too?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, se llama David.", "en": "Yes, his name's David." },
+              "reply": { "text": "¡Lo conozco!", "en": "I know him!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Estudia español en otra clase.", "en": "He studies Spanish in another class." },
+              "reply": { "text": "¡Yo también estudio español!", "en": "I'm learning Spanish too!" },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Comemos juntos al mediodía?", "en": "Would you like to have lunch together?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, vamos al comedor de la escuela.", "en": "Yes, let's go to the school cafeteria." },
+              "reply": { "text": "¡Vale! Me gusta la comida de allí.", "en": "Sure! I like the food there." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Hoy como en casa.", "en": "I'm going home for lunch today." },
+              "reply": { "text": "Entonces nos vemos por la tarde.", "en": "Let's meet this afternoon, then." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿A qué hora vamos a comer?", "en": "What time shall we go for lunch?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "A las doce.", "en": "At twelve." },
+              "reply": { "text": "Bien, a las doce vengo a buscarte.", "en": "OK, I'll come get you at twelve." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Vamos ahora?", "en": "How about now?" },
+              "reply": { "text": "¡Sí, yo también tengo hambre!", "en": "Sure, I'm hungry too!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Qué hacemos por la tarde?", "en": "What shall we do this afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Ven a mi casa a ver la tele.", "en": "Come to my place to watch TV." },
+              "reply": { "text": "Vale, llevo algo de fruta.", "en": "OK, I'll bring some fruit." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Vamos a leer juntos en la escuela.", "en": "Let's read together at school." },
+              "reply": { "text": "¡Vale, nos vemos en la puerta de la escuela!", "en": "OK, see you at the school gate!" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends-tickets-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "An extra ticket",
+      "speaker": "Diego",
+      "focus": [
+        "电影",
+        "票",
+        "一起",
+        "晚上",
+        "时间"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "我多了一张电影票，你今天晚上有时间吗？", "en": "I have a spare movie ticket. Are you free this evening?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有啊，是什么电影？", "en": "Yes. What film is it?" },
+              "reply": { "text": "是个小男孩和一只狗的故事。", "en": "It's the story of a boy and a dog." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我要上班，电影几点开始？", "en": "I'm working today. What time does the film start?" },
+              "reply": { "text": "七点半开始。", "en": "It starts at seven thirty." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你看过这部电影吗？", "en": "Have you seen this movie before?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "没看过，但是我看过这本书。", "en": "No, but I've read the book." },
+              "reply": { "text": "那别告诉我最后怎么样！", "en": "Then don't tell me the ending!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "看过，我还想再看一次。", "en": "Yes, and I'd like to see it again." },
+              "reply": { "text": "太好了，我也看过一次。", "en": "Great! I've seen it once too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你几点下班？", "en": "What time do you get off work?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "六点，时间够了。", "en": "At six. I have enough time." },
+              "reply": { "text": "那你不用着急。", "en": "Then there's no need to rush." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "七点。我得坐车去。", "en": "At seven. I'll have to take the bus." },
+              "reply": { "text": "电影院就在车站旁边。", "en": "The theater is right by the bus stop." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "我们一起进去，还是我先把票给你？", "en": "Shall we go in together or should I give you the ticket in advance?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "一起进去吧。", "en": "Let's go in together." },
+              "reply": { "text": "好，我穿一件红衣服，你很容易找到我。", "en": "OK, I'll wear a red shirt so you can spot me." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "你先把票发给我吧。", "en": "Please send me the ticket in advance." },
+              "reply": { "text": "好，我现在就发。", "en": "OK, I'll send it now." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "我们在哪儿见面？", "en": "Where shall we meet?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "在卖票的地方。", "en": "At the ticket office." },
+              "reply": { "text": "好，我七点二十分到。", "en": "OK, I'll be there at seven twenty." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "在大门左边吧，那边人少。", "en": "To the left of the entrance. It's less crowded there." },
+              "reply": { "text": "好，我给你买杯喝的。", "en": "Great. I'll get you a drink." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "手机上能看见票吗？", "en": "Can you see the ticket on your phone?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "看见了，是第五排吗？", "en": "Yes. Is it row five?" },
+              "reply": { "text": "对，我就坐在你旁边。", "en": "Yes, I'm sitting next to you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "还没有，你能再发一次吗？", "en": "Not yet. Can you send it again?" },
+              "reply": { "text": "这次我发到你的邮箱里了。", "en": "This time I sent it by email." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends-tickets-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "An extra ticket",
+      "speaker": "Diego",
+      "focus": [
+        "entrada",
+        "cine",
+        "película",
+        "tarde",
+        "hora"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Me sobra una entrada de cine. ¿Tienes tiempo esta tarde?", "en": "I have a spare movie ticket. Are you free this afternoon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ¿qué película es?", "en": "Yes. What film is it?" },
+              "reply": { "text": "Es la historia de un niño y un perro.", "en": "It's the story of a boy and a dog." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Trabajo hoy. ¿A qué hora empieza la película?", "en": "I'm working today. What time does the film start?" },
+              "reply": { "text": "Empieza a las siete y media.", "en": "It starts at seven thirty." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Ya has visto esta película?", "en": "Have you seen this movie before?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "No, pero he leído el libro.", "en": "No, but I've read the book." },
+              "reply": { "text": "¡Entonces no me cuentes el final!", "en": "Then don't tell me the ending!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Sí, y quiero verla otra vez.", "en": "Yes, and I'd like to see it again." },
+              "reply": { "text": "¡Genial! Yo también la he visto una vez.", "en": "Great! I've seen it once too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿A qué hora sales del trabajo?", "en": "What time do you get off work?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "A las seis. Me da tiempo.", "en": "At six. I have enough time." },
+              "reply": { "text": "Entonces no tienes que correr.", "en": "Then there's no need to rush." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "A las siete. Tengo que ir en autobús.", "en": "At seven. I'll have to take the bus." },
+              "reply": { "text": "El cine está al lado de la parada.", "en": "The theater is right by the bus stop." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Entramos juntos o te doy la entrada antes?", "en": "Shall we go in together or should I give you the ticket in advance?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Entramos juntos.", "en": "Let's go in together." },
+              "reply": { "text": "Vale, llevaré una camiseta roja para que me veas bien.", "en": "OK, I'll wear a red shirt so you can spot me." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Envíame la entrada antes, por favor.", "en": "Please send me the ticket in advance." },
+              "reply": { "text": "Vale, te la envío ahora.", "en": "OK, I'll send it now." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Dónde nos vemos?", "en": "Where shall we meet?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "En la taquilla.", "en": "At the ticket office." },
+              "reply": { "text": "Vale, llegaré a las siete y veinte.", "en": "OK, I'll be there at seven twenty." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "A la izquierda de la puerta. Hay menos gente.", "en": "To the left of the entrance. It's less crowded there." },
+              "reply": { "text": "Perfecto. Te compro algo de beber.", "en": "Great. I'll get you a drink." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Se ve la entrada en el móvil?", "en": "Can you see the ticket on your phone?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí. ¿Es la fila cinco?", "en": "Yes. Is it row five?" },
+              "reply": { "text": "Sí, me siento a tu lado.", "en": "Yes, I'm sitting next to you." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Todavía no. ¿Puedes enviarla otra vez?", "en": "Not yet. Can you send it again?" },
+              "reply": { "text": "Esta vez te la he mandado por correo electrónico.", "en": "This time I sent it by email." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends-photo-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "The missing photographer",
+      "speaker": "Marta",
+      "focus": [
+        "照片",
+        "记得",
+        "一起",
+        "见面",
+        "参加"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "我在准备同学见面会，发现这张照片里少了一个人。你记得是谁吗？", "en": "I'm planning our class reunion and someone's missing from this photo. Do you remember who?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是你吧？你总是给大家照相。", "en": "Isn't it you? You always took the group photos." },
+              "reply": { "text": "对，那天相机一直在我手里。", "en": "Yes, I had the camera in my hands all day." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "好像是小马，他那天生病了。", "en": "I think it's Ma. He was sick that day." },
+              "reply": { "text": "你再仔细看看，最后一排那个就是他。", "en": "Look closely. That's him in the back row." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "当时我为什么没请别人帮忙？", "en": "Why didn't I ask someone else to take it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "因为你说只有你会用那台相机。", "en": "Because you said only you knew how to use that camera." },
+              "reply": { "text": "我那时候对自己真有信心！", "en": "I was so sure of myself back then!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "旁边一个人也没有，大家都在照片里了。", "en": "There was nobody else around. Everyone but you was in the picture." },
+              "reply": { "text": "对，那天我们去得特别早。", "en": "That's right. We got there very early that day." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "他旁边那个拿着书包的人是谁？", "en": "And who's the person with the backpack next to him?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是我！我还拿着你的包呢。", "en": "That's me! I'm carrying your bag." },
+              "reply": { "text": "这么说，没在照片里的人是我！", "en": "Then I'm the one missing from the picture!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想起来了，那是我们班长。你在哪儿呢？", "en": "I remember now. That's our class representative. Where are you?" },
+              "reply": { "text": "我在给你们照相呢。", "en": "I was taking your picture." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "这次见面，我也想和大家一起照张相。你有什么办法？", "en": "This time I'd like to be in the picture with everyone. Any ideas?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "把手机放在高一点的地方，十秒以后自动拍。", "en": "We could put a phone up high and use the ten-second timer." },
+              "reply": { "text": "那我得找个离手机近一点儿的位置。", "en": "Then I'll have to find a spot close to the phone." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "请以前的老师帮忙吧。", "en": "How about asking our old teacher to help?" },
+              "reply": { "text": "她也来参加见面会，应该没问题。", "en": "She's coming to the reunion too. I'm sure she'll agree." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "如果有人没赶上那十秒呢？", "en": "What if someone doesn't get into place in time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "那就多拍几张，选最好的一张。", "en": "We'll take several and pick the best." },
+              "reply": { "text": "这次我一定站在中间！", "en": "This time I'm standing in the middle!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "就留着大家跑过来的样子吧。", "en": "Let's keep the shot of everyone running over." },
+              "reply": { "text": "那一定比站着不动有意思！", "en": "That'll be more fun than standing still!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "可是老师也想在照片里，怎么办？", "en": "But our teacher wants to be in the picture too. What should we do?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "请她带家人来，帮我们拍一张。", "en": "She could bring a family member to take the photo." },
+              "reply": { "text": "好主意，她儿子以前也在这儿上学。", "en": "Good idea. Her son went to this school too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我们带她回学校，请现在的学生帮忙。", "en": "We can go back to school with her and ask a current student." },
+              "reply": { "text": "多好的回忆！我们就站在原来的地方吧。", "en": "What a lovely memory! Let's stand in the very same spot." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends-photo-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "The missing photographer",
+      "speaker": "Marta",
+      "focus": [
+        "foto",
+        "cámara",
+        "recuerdo",
+        "grupo",
+        "volver"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Estoy preparando el encuentro de la clase y en esta foto falta alguien. ¿Recuerdas quién es?", "en": "I'm planning our class reunion and someone's missing from this photo. Do you remember who?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¿No serás tú? Siempre hacías las fotos del grupo.", "en": "Isn't it you? You always took the group photos." },
+              "reply": { "text": "Sí, aquel día no solté la cámara.", "en": "Yes, I had the camera in my hands all day." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Creo que es Marcos. Ese día estaba enfermo.", "en": "I think it's Marcos. He was sick that day." },
+              "reply": { "text": "Fíjate bien, es el de la última fila.", "en": "Look closely. That's him in the back row." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Por qué no le pediría a alguien que nos hiciera la foto?", "en": "Why didn't I ask someone else to take it?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Porque decías que solo tú sabías usar aquella cámara.", "en": "Because you said only you knew how to use that camera." },
+              "reply": { "text": "¡Qué segura estaba de mí misma!", "en": "I was so sure of myself back then!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No había nadie más. Todos estábamos en la foto menos tú.", "en": "There was nobody else around. Everyone but you was in the picture." },
+              "reply": { "text": "Es verdad, llegamos muy temprano aquel día.", "en": "That's right. We got there very early that day." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Y quién es la persona de la mochila que tiene al lado?", "en": "And who's the person with the backpack next to him?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "¡Soy yo! Y la mochila es tuya.", "en": "That's me! I'm carrying your bag." },
+              "reply": { "text": "Entonces, ¡la que falta soy yo!", "en": "Then I'm the one missing from the picture!" },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Ya me acuerdo. Es la delegada de clase. ¿Y tú dónde estás?", "en": "I remember now. That's our class representative. Where are you?" },
+              "reply": { "text": "Os estaba haciendo la foto.", "en": "I was taking your picture." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Esta vez me gustaría salir en la foto con todos. ¿Qué se te ocurre?", "en": "This time I'd like to be in the picture with everyone. Any ideas?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Podríamos poner el móvil en alto y usar el temporizador de diez segundos.", "en": "We could put a phone up high and use the ten-second timer." },
+              "reply": { "text": "Entonces tendré que colocarme cerca del móvil.", "en": "Then I'll have to find a spot close to the phone." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Y si le pedimos ayuda a nuestra antigua profesora?", "en": "How about asking our old teacher to help?" },
+              "reply": { "text": "También viene al encuentro. Seguro que acepta.", "en": "She's coming to the reunion too. I'm sure she'll agree." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Y si a alguien no le da tiempo a colocarse?", "en": "What if someone doesn't get into place in time?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Hacemos varias fotos y elegimos la mejor.", "en": "We'll take several and pick the best." },
+              "reply": { "text": "¡Esta vez me pongo en el centro!", "en": "This time I'm standing in the middle!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quedémonos con la foto de todos corriendo.", "en": "Let's keep the shot of everyone running over." },
+              "reply": { "text": "¡Será más divertido que posar sin moverse!", "en": "That'll be more fun than standing still!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "Pero la profesora también quiere salir. ¿Qué hacemos?", "en": "But our teacher wants to be in the picture too. What should we do?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Puede venir con un familiar que nos haga la foto.", "en": "She could bring a family member to take the photo." },
+              "reply": { "text": "Buena idea. Su hijo también estudió aquí.", "en": "Good idea. Her son went to this school too." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Podemos volver al colegio con ella y pedírselo a un estudiante.", "en": "We can go back to school with her and ask a current student." },
+              "reply": { "text": "¡Qué buen recuerdo! Vamos a ponernos en el mismo sitio de antes.", "en": "What a lovely memory! Let's stand in the very same spot." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "id": "hotel",
+  "title": "At the hotel",
+  "icon": "🏨",
+  "stories": [
+    {
+      "id": "hotel-breakfast-zh",
+      "language": "ZH",
+      "level": "HSK 1",
+      "title": "Breakfast before the train",
+      "speaker": "Receptionist",
+      "focus": [
+        "明天",
+        "吃",
+        "火车站",
+        "出租车",
+        "点"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "明天早上你在这儿吃饭吗？", "en": "Will you have breakfast here tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "吃。早饭几点开始？", "en": "Yes. What time does breakfast start?" },
+              "reply": { "text": "七点开始。", "en": "It starts at seven." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想去火车站吃。", "en": "I want to eat at the train station." },
+              "reply": { "text": "火车站里有个小饭馆。", "en": "There's a little restaurant at the station." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "你想吃什么？", "en": "What would you like for breakfast?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想吃面包。", "en": "I'd like some bread." },
+              "reply": { "text": "好，我们有热面包。", "en": "Good, we have warm bread." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "有鸡蛋吗？", "en": "Do you have eggs?" },
+              "reply": { "text": "有，还有牛奶。", "en": "Yes, and there's milk too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "你知道怎么去火车站吗？", "en": "Do you know how to get to the station?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想坐出租车。", "en": "I'd like to take a taxi." },
+              "reply": { "text": "坐车只要五分钟。", "en": "It's only five minutes by taxi." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我想走过去，远吗？", "en": "I'd like to walk. Is it far?" },
+              "reply": { "text": "不远，走十五分钟就到。", "en": "No, it's a fifteen-minute walk." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "明天早上你有多少时间？", "en": "How much time do you have tomorrow morning?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我八点就要走。", "en": "I have to leave at eight." },
+              "reply": { "text": "那你要早一点起床。", "en": "Then you'll need to get up early." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我十点走，有时间。", "en": "I'm leaving at ten. I have time." },
+              "reply": { "text": "那你可以多睡一会儿。", "en": "You can sleep a little longer." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "要我给你打电话吗？", "en": "Would you like me to call you?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "好，六点半给我打电话吧。", "en": "Yes, at six thirty, please." },
+              "reply": { "text": "好的，六点半。晚安！", "en": "OK, six thirty. Good night!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "不用了，我有手机。", "en": "No, thanks. I have my phone." },
+              "reply": { "text": "好，明天见！", "en": "OK, see you tomorrow!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "走以前想喝点儿什么吗？", "en": "Would you like a drink before you leave?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我想喝茶。", "en": "I'd like some tea." },
+              "reply": { "text": "好，明天早上七点就有热茶。", "en": "OK. There'll be hot tea from seven tomorrow morning." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "一杯水就好。", "en": "Just a glass of water." },
+              "reply": { "text": "好，明天来这儿找我。", "en": "OK, come see me here tomorrow." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-breakfast-es",
+      "language": "ES",
+      "level": "A1",
+      "title": "Breakfast before the train",
+      "speaker": "Receptionist",
+      "focus": [
+        "desayuno",
+        "tren",
+        "hora",
+        "mañana",
+        "pan"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "¿Vas a desayunar aquí mañana?", "en": "Will you have breakfast here tomorrow?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí. ¿A qué hora empieza el desayuno?", "en": "Yes. What time does breakfast start?" },
+              "reply": { "text": "Empieza a las siete.", "en": "It starts at seven." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero desayunar en la estación de tren.", "en": "I want to eat at the train station." },
+              "reply": { "text": "Hay un restaurante pequeño en la estación.", "en": "There's a little restaurant at the station." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Qué quieres desayunar?", "en": "What would you like for breakfast?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero pan.", "en": "I'd like some bread." },
+              "reply": { "text": "Muy bien, tenemos pan caliente.", "en": "Good, we have warm bread." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "¿Hay huevos?", "en": "Do you have eggs?" },
+              "reply": { "text": "Sí, y también hay leche.", "en": "Yes, and there's milk too." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Sabes cómo ir a la estación?", "en": "Do you know how to get to the station?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero ir en taxi.", "en": "I'd like to take a taxi." },
+              "reply": { "text": "En taxi son solo cinco minutos.", "en": "It's only five minutes by taxi." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Quiero ir a pie. ¿Está lejos?", "en": "I'd like to walk. Is it far?" },
+              "reply": { "text": "No, son quince minutos a pie.", "en": "No, it's a fifteen-minute walk." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Cuánto tiempo tienes mañana por la mañana?", "en": "How much time do you have tomorrow morning?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Tengo que salir a las ocho.", "en": "I have to leave at eight." },
+              "reply": { "text": "Entonces tienes que levantarte temprano.", "en": "Then you'll need to get up early." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Salgo a las diez. Tengo tiempo.", "en": "I'm leaving at ten. I have time." },
+              "reply": { "text": "Puedes dormir un poco más.", "en": "You can sleep a little longer." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Quieres que te llame?", "en": "Would you like me to call you?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, a las seis y media, por favor.", "en": "Yes, at six thirty, please." },
+              "reply": { "text": "De acuerdo, a las seis y media. ¡Buenas noches!", "en": "OK, six thirty. Good night!" }
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, gracias. Tengo el móvil.", "en": "No, thanks. I have my phone." },
+              "reply": { "text": "Muy bien. ¡Hasta mañana!", "en": "OK, see you tomorrow!" }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Quieres tomar algo antes de salir?", "en": "Would you like a drink before you leave?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Quiero un té.", "en": "I'd like some tea." },
+              "reply": { "text": "Muy bien. Mañana hay té caliente desde las siete.", "en": "OK. There'll be hot tea from seven tomorrow morning." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo un vaso de agua.", "en": "Just a glass of water." },
+              "reply": { "text": "Vale, mañana ven a verme aquí.", "en": "OK, come see me here tomorrow." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-noise-zh",
+      "language": "ZH",
+      "level": "HSK 2",
+      "title": "The sound next door",
+      "speaker": "Night receptionist",
+      "focus": [
+        "房间",
+        "旁边",
+        "晚上",
+        "休息",
+        "听"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "晚上好。您的房间有什么问题吗？", "en": "Good evening. Is there a problem with your room?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我听见旁边有人唱歌。", "en": "I can hear someone singing next door." },
+              "reply": { "text": "那边有一个小孩子。", "en": "There's a little boy in that room." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我的房间里有个奇怪的声音。", "en": "There's a strange noise in my room." },
+              "reply": { "text": "我来帮您找找。", "en": "I'll help you find out where it's coming from." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "唱了多长时间了？", "en": "How long has he been singing?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "快一个小时了。", "en": "Almost an hour." },
+              "reply": { "text": "我马上给他爸爸打电话。", "en": "I'll call his father right away." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "刚开始。还有音乐。", "en": "He's just started. There's music too." },
+              "reply": { "text": "今天是他的生日，我请他们小声一点。", "en": "It's his birthday. I'll ask them to keep it down." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "您在哪儿听得最清楚？", "en": "Where can you hear it most clearly?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "在窗户旁边。", "en": "By the window." },
+              "reply": { "text": "是外面的风。我把窗户关好。", "en": "It's the wind. I'll shut the window properly." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "就在门后面。", "en": "Right behind the door." },
+              "reply": { "text": "是这台旧电扇。我把它关了。", "en": "It's this old fan. I'll turn it off." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "现在可以好好休息了吗？", "en": "Can you rest comfortably now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "可以，已经听不见了。", "en": "Yes, I can't hear it anymore." },
+              "reply": { "text": "那就好。让您久等了。", "en": "I'm glad. Thanks for waiting." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "还是有点儿吵，能换个房间吗？", "en": "It's still a bit noisy. Could I change rooms?" },
+              "reply": { "text": "可以，楼上还有两间。", "en": "Yes, we have two rooms left upstairs." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "还需要什么吗？", "en": "Do you need anything else?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "请给我一杯热水。", "en": "A glass of hot water, please." },
+              "reply": { "text": "我去拿，给您放在门口。", "en": "I'll bring it and leave it by the door." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "不用了，我想睡觉了。", "en": "Nothing else. I'd like to sleep." },
+              "reply": { "text": "好的，祝您晚安。", "en": "All right. Sleep well." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "您想住哪一间？", "en": "Which of the two would you prefer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "离电梯远一点的。", "en": "The one farther from the elevator." },
+              "reply": { "text": "那就三一六，我帮您拿东西。", "en": "Room 316, then. I'll help with your things." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我喜欢能看见花园的那间。", "en": "I like the one overlooking the garden." },
+              "reply": { "text": "这是三〇二的房卡，晚上那边很安静。", "en": "Here's the key card for 302. It's very quiet there at night." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-noise-es",
+      "language": "ES",
+      "level": "A2",
+      "title": "The sound next door",
+      "speaker": "Night receptionist",
+      "focus": [
+        "habitación",
+        "ruido",
+        "música",
+        "dormir",
+        "puerta"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Buenas noches. ¿Hay algún problema con su habitación?", "en": "Good evening. Is there a problem with your room?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Oigo cantar a alguien en la habitación de al lado.", "en": "I can hear someone singing next door." },
+              "reply": { "text": "Hay un niño pequeño en esa habitación.", "en": "There's a little boy in that room." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Hay un ruido raro en mi habitación.", "en": "There's a strange noise in my room." },
+              "reply": { "text": "Voy a ayudarle a ver de dónde viene.", "en": "I'll help you find out where it's coming from." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Cuánto tiempo lleva cantando?", "en": "How long has he been singing?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Casi una hora.", "en": "Almost an hour." },
+              "reply": { "text": "Voy a llamar a su padre ahora mismo.", "en": "I'll call his father right away." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Acaba de empezar. También hay música.", "en": "He's just started. There's music too." },
+              "reply": { "text": "Hoy es su cumpleaños. Les pediré que bajen la voz.", "en": "It's his birthday. I'll ask them to keep it down." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Dónde se oye mejor?", "en": "Where can you hear it most clearly?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Al lado de la ventana.", "en": "By the window." },
+              "reply": { "text": "Es el viento. Voy a cerrar bien la ventana.", "en": "It's the wind. I'll shut the window properly." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Justo detrás de la puerta.", "en": "Right behind the door." },
+              "reply": { "text": "Es este ventilador viejo. Voy a apagarlo.", "en": "It's this old fan. I'll turn it off." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "¿Ya puede dormir bien?", "en": "Can you get some sleep now?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, ya no oigo nada.", "en": "Yes, I can't hear it anymore." },
+              "reply": { "text": "Me alegro. Gracias por esperar.", "en": "I'm glad. Thanks for waiting." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Todavía hay algo de ruido. ¿Puedo cambiar de habitación?", "en": "It's still a bit noisy. Could I change rooms?" },
+              "reply": { "text": "Sí, quedan dos habitaciones arriba.", "en": "Yes, we have two rooms left upstairs." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Necesita algo más?", "en": "Do you need anything else?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Un vaso de agua caliente, por favor.", "en": "A glass of hot water, please." },
+              "reply": { "text": "Se lo traigo y se lo dejo en la puerta.", "en": "I'll bring it and leave it by the door." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Nada más. Quiero dormir.", "en": "Nothing else. I'd like to sleep." },
+              "reply": { "text": "Muy bien. Que descanse.", "en": "All right. Sleep well." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Cuál de las dos prefiere?", "en": "Which of the two would you prefer?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La que está más lejos del ascensor.", "en": "The one farther from the elevator." },
+              "reply": { "text": "Entonces, la 316. Le ayudo con las cosas.", "en": "Room 316, then. I'll help with your things." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me gusta la que da al jardín.", "en": "I like the one overlooking the garden." },
+              "reply": { "text": "Aquí tiene la tarjeta de la 302. Por la noche es muy tranquila.", "en": "Here's the key card for 302. It's very quiet there at night." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-case-zh",
+      "language": "ZH",
+      "level": "HSK 3",
+      "title": "Two bags, one name",
+      "speaker": "Hotel porter",
+      "focus": [
+        "行李箱",
+        "名字",
+        "检查",
+        "护照",
+        "机场"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "这两个行李箱上写的名字一样。您还记得自己的箱子有什么特别的地方吗？", "en": "These two suitcases have the same name on them. Do you remember what makes yours stand out?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "我的箱子上有一条红带子。", "en": "Mine has a red ribbon on it." },
+              "reply": { "text": "这儿有一条，可是已经掉在地上了。", "en": "There's one here, but it's fallen on the floor." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我的箱子有一个轮子坏了。", "en": "One of the wheels on my suitcase is broken." },
+              "reply": { "text": "我把箱子转过来，咱们一起检查一下。", "en": "I'll turn the bags around so we can check the wheels." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "带子上还写着什么吗？", "en": "Is there anything written on the ribbon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "有，我女儿写了一个“家”字。", "en": "Yes, my daughter wrote the character for “home.”" },
+              "reply": { "text": "我看见了！这条带子是您的。", "en": "I see it! The ribbon is yours." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "没有，不过我手机里有照片。", "en": "No, but I've got a photo on my phone." },
+              "reply": { "text": "照片里那个箱子的手把是黑色的。", "en": "The handle on the bag in the photo is black." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "您记得是哪个轮子吗？", "en": "Do you remember which wheel it was?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "把箱子放平，是左下角那个。", "en": "When the case is lying flat, it's the bottom left one." },
+              "reply": { "text": "这只箱子的左下角少了一个轮子。", "en": "This case is missing that very wheel." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我只记得推着走的时候声音特别大。", "en": "I just remember it made a lot of noise when I moved it." },
+              "reply": { "text": "我推了一下，蓝色的那个确实很响。", "en": "I tried moving them. The blue one really is noisy." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "为了把行李还给您，我还得对一下号码。您带着行李牌吗？", "en": "I need to check the number before I can give you your luggage. Do you still have the claim ticket?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "找到了，原来夹在护照里。", "en": "Found it. It was tucked inside my passport." },
+              "reply": { "text": "号码对上了。这只才是您的。", "en": "The numbers match. This is your bag." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "我把行李牌忘在房间里了。", "en": "I left the claim ticket in my room." },
+              "reply": { "text": "没关系，前台也能帮您查。", "en": "That's all right. The front desk can check it too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "您是直接去机场吗？", "en": "Are you going straight to the airport?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "是的，车已经在外面等我了。", "en": "Yes, the car's already waiting outside." },
+              "reply": { "text": "我帮您把箱子送到车上。", "en": "I'll take your suitcase to the car." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "还早，我想给箱子系条带子。", "en": "It's still early. I'll tie on a ribbon first." },
+              "reply": { "text": "给您一条黄的，这样更容易找到。", "en": "Here's a yellow one. That'll make it easier to spot." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "我陪您去前台，还是在这儿等您回来？", "en": "Would you like me to come to the front desk with you or wait here for you?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "麻烦您一起去吧，我怕说不清楚。", "en": "Please come with me. I'm worried I won't be able to explain it clearly." },
+              "reply": { "text": "好，我先把两个箱子都放回去。", "en": "Of course. I'll put both bags back first." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "我自己上楼拿行李牌，您在这儿等一下。", "en": "I'll go upstairs for the ticket. Please wait here a moment." },
+              "reply": { "text": "好的，您慢慢来，我会看好行李的。", "en": "Sure. Take your time. I'll keep an eye on the luggage." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel-case-es",
+      "language": "ES",
+      "level": "B1",
+      "title": "Two bags, one name",
+      "speaker": "Hotel porter",
+      "focus": [
+        "maleta",
+        "nombre",
+        "equipaje",
+        "pasaporte",
+        "aeropuerto"
+      ],
+      "turns": [
+        {
+          "id": "start",
+          "line": { "text": "Estas dos maletas llevan el mismo nombre. ¿Recuerda algo que distinga la suya?", "en": "These two suitcases have the same name on them. Do you remember what makes yours stand out?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "La mía lleva una cinta roja.", "en": "Mine has a red ribbon on it." },
+              "reply": { "text": "Aquí hay una, pero se ha caído al suelo.", "en": "There's one here, but it's fallen on the floor." },
+              "next": "left"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Una de las ruedas de mi maleta está rota.", "en": "One of the wheels on my suitcase is broken." },
+              "reply": { "text": "Voy a darles la vuelta para que comprobemos las ruedas.", "en": "I'll turn the bags around so we can check the wheels." },
+              "next": "right"
+            }
+          ]
+        },
+        {
+          "id": "left",
+          "line": { "text": "¿Hay algo escrito en la cinta?", "en": "Is there anything written on the ribbon?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, mi hija escribió la palabra «casa».", "en": "Yes, my daughter wrote the word “home.”" },
+              "reply": { "text": "¡Ya lo veo! La cinta es suya.", "en": "I see it! The ribbon is yours." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "No, pero tengo una foto en el móvil.", "en": "No, but I've got a photo on my phone." },
+              "reply": { "text": "En la foto se ve que el asa es negra.", "en": "The handle on the bag in the photo is black." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "line": { "text": "¿Recuerda qué rueda era?", "en": "Do you remember which wheel it was?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Con la maleta tumbada, la de abajo a la izquierda.", "en": "When the case is lying flat, it's the bottom left one." },
+              "reply": { "text": "A esta le falta justo esa rueda.", "en": "This case is missing that very wheel." },
+              "next": "plan"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Solo recuerdo que hacía mucho ruido al moverla.", "en": "I just remember it made a lot of noise when I moved it." },
+              "reply": { "text": "He probado a moverlas y la azul sí que hace ruido.", "en": "I tried moving them. The blue one really is noisy." },
+              "next": "plan"
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "line": { "text": "Antes de entregarle el equipaje tengo que comprobar el número. ¿Conserva el resguardo?", "en": "I need to check the number before I can give you your luggage. Do you still have the claim ticket?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Lo he encontrado. Lo tenía dentro del pasaporte.", "en": "Found it. It was tucked inside my passport." },
+              "reply": { "text": "El número coincide. Esta es la suya.", "en": "The numbers match. This is your bag." },
+              "next": "first"
+            },
+            {
+              "id": "b",
+              "say": { "text": "Me he dejado el resguardo en la habitación.", "en": "I left the claim ticket in my room." },
+              "reply": { "text": "No se preocupe, también pueden comprobarlo en recepción.", "en": "That's all right. The front desk can check it too." },
+              "next": "second"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "line": { "text": "¿Va directamente al aeropuerto?", "en": "Are you going straight to the airport?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Sí, el coche ya me espera fuera.", "en": "Yes, the car's already waiting outside." },
+              "reply": { "text": "Le llevo la maleta hasta el coche.", "en": "I'll take your suitcase to the car." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Todavía es pronto. Primero voy a ponerle una cinta.", "en": "It's still early. I'll tie on a ribbon first." },
+              "reply": { "text": "Tome esta amarilla. Así será más fácil reconocerla.", "en": "Here's a yellow one. That'll make it easier to spot." }
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "line": { "text": "¿Quiere que le acompañe a recepción o prefiere que le espere aquí?", "en": "Would you like me to come to the front desk with you or wait here for you?" },
+          "choices": [
+            {
+              "id": "a",
+              "say": { "text": "Acompáñeme, por favor. Me preocupa no saber explicarlo bien.", "en": "Please come with me. I'm worried I won't be able to explain it clearly." },
+              "reply": { "text": "Claro. Primero guardaré las dos maletas.", "en": "Of course. I'll put both bags back first." }
+            },
+            {
+              "id": "b",
+              "say": { "text": "Subiré a por el resguardo. Espéreme aquí un momento.", "en": "I'll go upstairs for the ticket. Please wait here a moment." },
+              "reply": { "text": "De acuerdo. Tómese su tiempo, yo vigilo el equipaje.", "en": "Sure. Take your time. I'll keep an eye on the luggage." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
